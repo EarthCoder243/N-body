@@ -31,3 +31,7 @@ build-headless/nbody-mpi
 build-mpi/nbody-compare
 build-mpi/nbody-headless
 bench/results/f1-local-supervisor.log
+build-docker/compile_commands.json
+build-docker/nbody-compare
+build-docker/nbody-headless
+build-docker/nbody-mpi

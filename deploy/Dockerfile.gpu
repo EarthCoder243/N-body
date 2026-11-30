@@ -1,7 +1,7 @@
 #GPU worker image: same as deploy/Dockerfile, but built on NVIDIA's CUDA images with -DNBODY_CUDA=ON
 #Both images use Ubuntu 24.04's OpenMPI, so CPU and GPU ranks run the same MPI version
 
-FROM nvidia/cuda:12.6.3-devel-ubuntu24.04 AS builder
+FROM nvidia/cuda:12.8.1-devel-ubuntu24.04 AS builder
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential cmake openmpi-bin libopenmpi-dev \
@@ -11,10 +11,10 @@ COPY CMakeLists.txt .
 COPY core core
 COPY apps apps
 
-RUN cmake -S . -B build -DNBODY_GUI=OFF -DNBODY_MPI=ON -DNBODY_CUDA=ON -DNBODY_ARCH=x86-64-v3 \
+RUN cmake -S . -B build -DNBODY_GUI=OFF -DNBODY_MPI=ON -DNBODY_CUDA=ON -DNBODY_ARCH=x86-64-v3 -DCMAKE_CUDA_ARCHITECTURES="86;120" \
     && cmake --build build -j
 
-FROM nvidia/cuda:12.6.3-runtime-ubuntu24.04
+FROM nvidia/cuda:12.8.1-runtime-ubuntu24.04
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libgomp1 openmpi-bin openssh-client openssh-server python3 \

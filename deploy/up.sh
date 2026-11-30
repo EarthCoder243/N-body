@@ -6,10 +6,12 @@ cd "$(dirname "$0")"
 TAG="${TAG:-$(git rev-parse --short HEAD)}"
 if [ -n "${REGISTRY:-}" ]; then
     IMAGE="$REGISTRY/nbody-cpu:$TAG"
+    GPU_IMAGE="$REGISTRY/nbody-gpu:$TAG"
 else
     IMAGE="nbody-cpu:$TAG"
+    GPU_IMAGE="nbody-gpu:$TAG"
 fi
-export IMAGE
+export IMAGE GPU_IMAGE
 if [ "${LOCAL:-0}" = "1" ]; then
     docker stack deploy -c stack.yml -c stack.local.yml nbody
 else

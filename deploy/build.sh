@@ -9,3 +9,13 @@ if [ -n "${REGISTRY:-}" ]; then
     docker push "$REGISTRY/nbody-cpu:$TAG"
 fi
 echo "Built nbody-cpu:$TAG"
+
+#GPU=1 also builds the GPU worker image
+if [ "${GPU:-0}" = "1" ]; then
+    docker build -f deploy/Dockerfile.gpu -t nbody-gpu:"$TAG" -t nbody-gpu:latest .
+    if [ -n "${REGISTRY:-}" ]; then
+        docker tag nbody-gpu:"$TAG" "$REGISTRY/nbody-gpu:$TAG"
+        docker push "$REGISTRY/nbody-gpu:$TAG"
+    fi
+    echo "Built nbody-gpu:$TAG"
+fi

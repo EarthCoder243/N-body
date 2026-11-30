@@ -18,6 +18,11 @@ struct KernelResources
 {
     int backend = BACKEND_OMP;
     std::vector<float> x, y, z, m;
+    //CUDA backend only: gpu copies of positions and accelerations, sized for capacity particles
+    Vec4* devPos = nullptr;
+    Vec4* devAcc = nullptr;
+    int capacity = 0;
+    int blockSize = 256;
 };
 
 int parseBackend(const std::string& name); //"seq", "omp", "cuda", -1 if unknown
@@ -30,5 +35,13 @@ void computeForces(KernelResources& resources, const Vec4* pos, int n, int begin
 void forcesSequential(const Vec4* pos, int n, int begin, int end, Vec4* acc, const SimParams& params);
 void forcesOpenMP(KernelResources& resources, const Vec4* pos, int n, int begin, int end,
                    Vec4* acc, const SimParams& params);
+
+//CUDA backend, only built with -DNBODY_CUDA=ON (core/src/forces_cuda.cu)
+#ifdef NBODY_HAVE_CUDA
+bool initializeCuda(KernelResources& resources);
+void releaseCuda(KernelResources& resources);
+void forcesCuda(KernelResources& resources, const Vec4* pos, int n, int begin, int end,
+                Vec4* acc, const SimParams& params);
+#endif
 
 #endif

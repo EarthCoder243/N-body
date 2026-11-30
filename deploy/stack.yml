@@ -34,7 +34,29 @@ services:
         constraints: [node.labels.compute == cpu]
       restart_policy: {condition: any, delay: 2s}
       update_config: {parallelism: 1, failure_action: rollback}
-
+  worker-gpu:
+    image: ${GPU_IMAGE:-nbody-gpu:latest}
+    environment:
+      ROLE: worker
+      BACKEND: cuda
+      THREADS: "${GPU_THREADS:-0}"
+      NODE_HOSTNAME: "{{.Node.Hostname}}"
+      TASK_SLOT: "{{.Task.Slot}}"
+      SUPERVISOR_ADDR: supervisor
+    networks: [mpi-net]
+    secrets: [mpi_ssh_key, mpi_ssh_pub]
+    volumes: ["ckpt:/ckpt"]
+    deploy:
+      mode: global
+      endpoint_mode: dnsrr
+      placement:
+        constraints: [node.labels.compute == gpu]
+      resources:
+        reservations:
+          generic_resources:
+            - discrete_resource_spec: {kind: NVIDIA-GPU, value: 1}
+      restart_policy: {condition: any, delay: 2s}
+      update_config: {parallelism: 1, failure_action: rollback}
   supervisor:
     image: ${IMAGE:-nbody-cpu:latest}
     environment:

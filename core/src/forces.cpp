@@ -48,8 +48,12 @@ bool initializeKernel(KernelResources& resources, int backend)
     }
     if(backend == BACKEND_CUDA)
     {
-        fprintf(stderr, "This build has no CUDA backend yet\n");
-        return false;
+        #ifdef NBODY_HAVE_CUDA
+        return initializeCuda(resources);
+        #else
+                fprintf(stderr, "This build has no CUDA backend (configure with -DNBODY_CUDA=ON)\n");
+                return false;
+        #endif
     }
     fprintf(stderr, "Unknown backend %d\n", backend);
     return false;
@@ -61,6 +65,9 @@ void releaseKernel(KernelResources& resources)
     resources.y.clear();
     resources.z.clear();
     resources.m.clear();
+    #ifdef NBODY_HAVE_CUDA
+        releaseCuda(resources);
+    #endif
 }
 
 void computeForces(KernelResources& resources, const Vec4* pos, int n, int begin, int end,
@@ -74,4 +81,10 @@ void computeForces(KernelResources& resources, const Vec4* pos, int n, int begin
     {
         forcesOpenMP(resources, pos, n, begin, end, acc, params);
     }
+    #ifdef NBODY_HAVE_CUDA
+        else if(resources.backend == BACKEND_CUDA)
+        {
+            forcesCuda(resources, pos, n, begin, end, acc, params);
+        }
+    #endif
 }

@@ -68,7 +68,16 @@ bool initializeCuda(KernelResources& resources)
     const char* block = getenv("NBODY_CUDA_BLOCK");
     if(block != nullptr)
     {
-        resources.blockSize = atoi(block);
+        //only accept a block size CUDA allows (1-1024), otherwise keep the default
+        int size = atoi(block);
+        if(size > 0 && size <= 1024)
+        {
+            resources.blockSize = size;
+        }
+        else
+        {
+            fprintf(stderr, "Ignoring NBODY_CUDA_BLOCK=%s, using %d\n", block, resources.blockSize);
+        }
     }
     cudaDeviceProp prop;
     check(cudaGetDeviceProperties(&prop, 0), "cudaGetDeviceProperties");

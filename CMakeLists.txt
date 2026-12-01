@@ -98,7 +98,7 @@ if(NBODY_HEADLESS OR NBODY_MPI)
   if(NBODY_CUDA)
     # core/src/forces_cuda.cu is added in step 6
     if(NOT DEFINED CMAKE_CUDA_ARCHITECTURES)
-      set(CMAKE_CUDA_ARCHITECTURES 86) # RTX 3050 Ti (Ampere)
+      set(CMAKE_CUDA_ARCHITECTURES "86;120") # RTX 3050 Ti (86, Ampere) and RTX 5060(120, Blackwell)
     endif()
     enable_language(CUDA)
     find_package(CUDAToolkit REQUIRED)

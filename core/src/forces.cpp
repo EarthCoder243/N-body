@@ -51,8 +51,8 @@ bool initializeKernel(KernelResources& resources, int backend)
         #ifdef NBODY_HAVE_CUDA
         return initializeCuda(resources);
         #else
-                fprintf(stderr, "This build has no CUDA backend (configure with -DNBODY_CUDA=ON)\n");
-                return false;
+        fprintf(stderr, "This build has no CUDA backend (configure with -DNBODY_CUDA=ON)\n");
+        return false;
         #endif
     }
     fprintf(stderr, "Unknown backend %d\n", backend);
@@ -66,7 +66,10 @@ void releaseKernel(KernelResources& resources)
     resources.z.clear();
     resources.m.clear();
     #ifdef NBODY_HAVE_CUDA
+    if(resources.backend == BACKEND_CUDA) 
+    {
         releaseCuda(resources);
+    }
     #endif
 }
 

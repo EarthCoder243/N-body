@@ -1,0 +1,92 @@
+#Monitoring stack (Member C). Deploy with: docker stack deploy -c deploy/monitoring.yml mon
+#Prometheus discovers Swarm tasks/nodes itself through the Docker socket, so new workers are scraped without config edits.
+version: "3.8"
+
+networks:
+  mpi-net:
+    external: true
+
+configs:
+  prometheus_yml:
+    file: ./monitoring/prometheus.yml
+  alerts_yml:
+    file: ./monitoring/alerts.yml
+
+volumes:
+  prom-data: {}
+  grafana-data: {}
+
+services:
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.retention.time=7d
+    configs:
+      - {source: prometheus_yml, target: /etc/prometheus/prometheus.yml}
+      - {source: alerts_yml, target: /etc/prometheus/alerts.yml}
+    volumes:
+      - prom-data:/prometheus
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    ports: ["9090:9090"]
+    networks: [mpi-net]
+    user: root
+    deploy:
+      replicas: 1
+      placement:
+        constraints: [node.role == manager, node.labels.infra == true]
+
+  pushgateway:
+    image: prom/pushgateway:v1.9.0
+    ports: ["9091:9091"]
+    networks: [mpi-net]
+    deploy:
+      replicas: 1
+      placement:
+        constraints: [node.labels.infra == true]
+
+  grafana:
+    image: grafana/grafana:11.2.0
+    ports: ["3000:3000"]
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: "${GRAFANA_PASSWORD:-nbody}"
+    volumes:
+      - grafana-data:/var/lib/grafana
+    networks: [mpi-net]
+    deploy:
+      replicas: 1
+      placement:
+        constraints: [node.labels.infra == true]
+
+  node-exporter:
+    image: prom/node-exporter:v1.8.2
+    command: ["--path.rootfs=/host"]
+    volumes: ["/:/host:ro,rslave"]
+    networks: [mpi-net]
+    deploy:
+      mode: global
+      endpoint_mode: dnsrr
+      labels: {prometheus-job: node}
+
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:v0.49.1
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker/:/var/lib/docker:ro
+    networks: [mpi-net]
+    deploy:
+      mode: global
+      endpoint_mode: dnsrr
+      labels: {prometheus-job: cadvisor}
+
+  gpu-exporter:
+    image: utkuozdemir/nvidia_gpu_exporter:1.2.1
+    networks: [mpi-net]
+    deploy:
+      mode: global
+      endpoint_mode: dnsrr
+      labels: {prometheus-job: gpu}
+      placement:
+        constraints: [node.labels.compute == gpu]

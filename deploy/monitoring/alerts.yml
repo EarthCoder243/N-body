@@ -1,0 +1,26 @@
+groups:
+  - name: nbody
+    rules:
+      - alert: LoadImbalance
+        expr: nbody_imbalance > 1.2
+        for: 25s            #~5 rebalance windows
+        labels: {severity: warning}
+        annotations: {summary: "Imbalance {{ $value }} above 1.2"}
+      - alert: NodeSilent
+        expr: up{job=~"node|cadvisor"} == 0
+        for: 10s
+        labels: {severity: critical}
+        annotations: {summary: "{{ $labels.node }} not reporting for 10 s"}
+      - alert: CheckpointStale
+        expr: time() - nbody_last_checkpoint_timestamp_seconds > 2 * nbody_ckpt_interval_seconds
+        labels: {severity: warning}
+        annotations: {summary: "Checkpoint older than 2 intervals"}
+      - alert: GpuHot
+        expr: nvidia_smi_temperature_gpu > 85
+        for: 10s
+        labels: {severity: warning}
+        annotations: {summary: "GPU above 85 C"}
+      - alert: ManagerQuorumRisk
+        expr: count(dockerswarm_node_role{role="manager"} == 1) < 2 or count(up{job="swarm-nodes"} == 1) < 2
+        labels: {severity: critical}
+        annotations: {summary: "Fewer than 2 managers reachable"}

@@ -1,8 +1,8 @@
 #!/bin/sh
-#Fault injection for fault matrix. Usage: bench/faults.sh F1|F2|F4|F5|F6 [run_number]
+#Fault injection for fault matrix. Usage: bench/faults.sh F1|F2|F3|F4|F5|F6|F7 [run_number]
 #Appends time,fault,run,detail to bench/results/faults.csv
 set -eu
-FAULT="${1:?usage: faults.sh  F1|F2|F4|F5|F6 [run]}"
+FAULT="${1:?usage: faults.sh  F1|F2|F3|F4|F5|F6|F7 [run]}"
 RUN="${2:-1}"
 OUT="$(dirname "$0")/results/faults.csv"
 mkdir -p "$(dirname "$OUT")"
@@ -23,6 +23,21 @@ case "$FAULT" in
     F2|F5) #Node loss(F2 node3, F5 the supervisor's node)
         record "node $(hostname) going down"
         echo "Now shut this machine down (wsl --shutdown in PowerShell or power off)"
+        ;;
+    F3) #Network partition: drop all overlay/swarm traffic on this node for 30 s (run on the laptop)
+        record "partition start 30s"
+        sudo iptables -I INPUT -j DROP; sudo iptables -I OUTPUT -j DROP
+        sleep 30
+        sudo iptables -D INPUT -j DROP; sudo iptables -D OUTPUT -j DROP
+        record "partition healed"
+        ;;
+    F7) #Planned maintenance, run on a manager. NODE=node3 by default; restores with 'active' after 60 s
+        NODE="${NODE:-node3}"
+        record "drain $NODE"
+        docker node update --availability drain "$NODE" > /dev/null
+        sleep 60
+        docker node update --availability active "$NODE" > /dev/null
+        record "active $NODE"
         ;;
     F4) #Straggler: burns every core on this node until stopped
         CORES="$(nproc)"

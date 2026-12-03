@@ -6,7 +6,7 @@ import os
 import socket
 import time
 
-SUPERVISOR = os.environ.get("SUPERVISOR_ADDR", "supervisor")
+SUPERVISORS = os.environ.get("SUPERVISOR_ADDR", "supervisor").split(",")
 PORT = int(os.environ.get("HEARTBEAT_PORT", "9999"))
 NODE = os.environ.get("NODE_HOSTNAME", socket.gethostname())
 BACKEND = os.environ.get("BACKEND", "omp")
@@ -26,13 +26,14 @@ def overlay_ip(address):
 def main():
     sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
     while True:
-        try:
-            address = socket.gethostbyname(SUPERVISOR)
-            beat = {"ip": overlay_ip(address), "node":NODE, "backend":BACKEND,
-                    "threads":THREADS, "task":socket.gethostname()}
-            sock.sendto(json.dumps(beat).encode(), (address, PORT))
-        except OSError:
-            pass #Supervisor not up yet or moving
+        for name in SUPERVISORS:
+            try:
+                address = socket.gethostbyname(name.strip())
+                beat = {"ip": overlay_ip(address), "node":NODE, "backend":BACKEND,
+                        "threads":THREADS, "task":socket.gethostname()}
+                sock.sendto(json.dumps(beat).encode(), (address, PORT))
+            except OSError:
+                pass #Supervisor not up yet or moving
         time.sleep(INTERVAL)
 
 if __name__ == "__main__":

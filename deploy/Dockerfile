@@ -27,7 +27,7 @@ RUN userdel -r ubuntu \
     && rm -f /etc/ssh/ssh_host_*
 
 RUN printf '%s\n' \
-    'Port 22' \
+    'Port 2222' \
     'PermitRootLogin no' \
     'PasswordAuthentication no' \
     'PubkeyAuthentication yes' \

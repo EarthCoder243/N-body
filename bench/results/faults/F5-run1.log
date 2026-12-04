@@ -1,0 +1,113 @@
+1796373844.545,supervisor_start,DESKTOP-5H0S4S4
+1796373844.648,worker_seen,192.168.73.12 TheLaptop cuda
+1796373844.917,worker_seen,192.168.73.10 DESKTOP-5H0S4S4 omp
+1796373850.046,launch,2 workers DESKTOP-5H0S4S4/omp TheLaptop/cuda
+CUDA device: NVIDIA GeForce RTX 3050 Ti Laptop GPU, block size 256
+Resumed at step 1500 from rank 1's checkpoint
+1796373852.274,resume,Resumed at step 1500 from rank 1's checkpoint
+[rank 0] host=DESKTOP-5H0S4S4,backend=omp,threads=24,throughput=3.199e+10,begin=0,count=19985
+[rank 1] host=TheLaptop,backend=cuda,threads=20,throughput=1.281e+11,begin=19985,count=80015
+progress step=1510
+1796373853.250,progress,progress step=1510
+rebalance step=1520,imbalance=1.101,rank0_count=16953
+1796373854.017,rebalance,rebalance step=1520 imbalance=1.101 rank0_count=16953
+progress step=1520
+1796373854.018,progress,progress step=1520
+progress step=1530
+1796373854.707,progress,progress step=1530
+progress step=1540
+1796373855.381,progress,progress step=1540
+progress step=1550
+1796373856.024,progress,progress step=1550
+progress step=1560
+1796373856.694,progress,progress step=1560
+progress step=1570
+1796373857.347,progress,progress step=1570
+progress step=1580
+1796373858.021,progress,progress step=1580
+progress step=1590
+1796373858.673,progress,progress step=1590
+progress step=1600
+1796373859.344,progress,progress step=1600
+progress step=1610
+1796373860.033,progress,progress step=1610
+progress step=1620
+1796373860.693,progress,progress step=1620
+progress step=1630
+1796373861.371,progress,progress step=1630
+progress step=1640
+1796373862.035,progress,progress step=1640
+progress step=1650
+1796373862.714,progress,progress step=1650
+progress step=1660
+1796373863.376,progress,progress step=1660
+progress step=1670
+1796373864.067,progress,progress step=1670
+progress step=1680
+1796373864.715,progress,progress step=1680
+progress step=1690
+1796373865.413,progress,progress step=1690
+progress step=1700
+1796373866.050,progress,progress step=1700
+progress step=1710
+1796373866.778,progress,progress step=1710
+rebalance step=1720,imbalance=1.059,rank0_count=15360
+1796373867.521,rebalance,rebalance step=1720 imbalance=1.059 rank0_count=15360
+progress step=1720
+1796373867.522,progress,progress step=1720
+progress step=1730
+1796373868.190,progress,progress step=1730
+progress step=1740
+1796373868.807,progress,progress step=1740
+progress step=1750
+1796373869.470,progress,progress step=1750
+progress step=1760
+1796373870.081,progress,progress step=1760
+progress step=1770
+1796373870.704,progress,progress step=1770
+progress step=1780
+1796373871.340,progress,progress step=1780
+progress step=1790
+1796373871.994,progress,progress step=1790
+progress step=1800
+1796373872.630,progress,progress step=1800
+progress step=1810
+1796373873.272,progress,progress step=1810
+progress step=1820
+1796373873.900,progress,progress step=1820
+progress step=1830
+1796373874.535,progress,progress step=1830
+progress step=1840
+1796373875.177,progress,progress step=1840
+progress step=1850
+1796373875.805,progress,progress step=1850
+progress step=1860
+1796373876.439,progress,progress step=1860
+progress step=1870
+1796373877.146,progress,progress step=1870
+rebalance step=1880,imbalance=1.082,rank0_count=13353
+1796373877.903,rebalance,rebalance step=1880 imbalance=1.082 rank0_count=13353
+progress step=1880
+1796373877.903,progress,progress step=1880
+progress step=1890
+1796373878.461,progress,progress step=1890
+rebalance step=1900,imbalance=1.101,rank0_count=15871
+1796373879.096,rebalance,rebalance step=1900 imbalance=1.101 rank0_count=15871
+progress step=1900
+1796373879.096,progress,progress step=1900
+progress step=1910
+1796373879.779,progress,progress step=1910
+progress step=1920
+1796373880.447,progress,progress step=1920
+progress step=1930
+1796373881.106,progress,progress step=1930
+progress step=1940
+1796373881.751,progress,progress step=1940
+progress step=1950
+1796373882.384,progress,progress step=1950
+progress step=1960
+1796373883.019,progress,progress step=1960
+progress step=1970
+1796373883.667,progress,progress step=1970
+progress step=1980
+1796373884.381,progress,progress step=1980

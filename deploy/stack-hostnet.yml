@@ -60,7 +60,7 @@ services:
       update_config: {parallelism: 1, failure_action: rollback}
 
   supervisor:
-    image: ${IMAGE:-nbody-cpu:latest}
+    image: ${GPU_IMAGE:-nbody-gpu:latest}
     environment:
       ROLE: supervisor
       NODE_HOSTNAME: "{{.Node.Hostname}}"
@@ -75,6 +75,6 @@ services:
     deploy:
       replicas: 1
       placement:
-        constraints: [node.role == manager]
+        constraints: [node.role == manager, node.labels.infra == true]
         preferences: [{spread: node.labels.infra}]
       restart_policy: {condition: on-failure, delay: 2s}

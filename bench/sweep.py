@@ -27,7 +27,7 @@ def baremetal(a, ranks, n, label, out):
 
 def swarm(a, ranks, n, label, out):
     env = dict(os.environ, MIN_WORKERS=str(ranks),
-               JOB_ARGS=f"-n {n} --steps {a.steps} --results /ckpt/{label}.csv --label {label}")
+               JOB_ARGS=f"-n {n} --steps {a.steps} --results /ckpt/{label}.csv --label {label} {a.extra}")
     subprocess.run([os.path.join(ROOT, "deploy", "down.sh")], check=False)
     time.sleep(10)
     subprocess.run([os.path.join(ROOT, "deploy", "up.sh")], env=env, check=True)
@@ -63,6 +63,7 @@ def main():
     p.add_argument("--binary", default="build/nbody-mpi")
     p.add_argument("--timeout", type=int, default=900)
     p.add_argument("--out", default="")
+    p.add_argument("--extra", default="", help="extra nbody-mpi args appended to JOB_ARGS")
     a = p.parse_args()
 
     os.makedirs(RES, exist_ok=True)

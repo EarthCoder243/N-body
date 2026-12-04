@@ -337,15 +337,15 @@ bool rebalance(SimState& state, std::vector<int>& counts, std::vector<int>& disp
 }
 
 /*
-Finds the newest step that every rank with checkpoints has, loads it on lowest rank that has it, and broadcasts to everyone. Returns false if no rank has a checkpoint
+Finds the newest step that any rank with checkpoints has, loads it on lowest rank that has it, and broadcasts to everyone. Returns false if no rank has a checkpoint
 */
 bool resumeFromCheckpoint(SimState& state, const std::string& dir, int rank, int size, bool checkpointWriter, MPI_Datatype vec4Type)
 {
     uint64_t newest = 0;
-    uint64_t mine = newestCheckpoint(dir, newest) ? newest : UINT64_MAX;
-    uint64_t common;
-    MPI_Allreduce(&mine, &common, 1, MPI_UINT64_T, MPI_MIN, MPI_COMM_WORLD);
-    if(common == UINT64_MAX)
+    uint64_t mine = newestCheckpoint(dir, newest) ? newest + 1 : 0; //0 means rank has no checkpoints
+    uint64_t best;
+    MPI_Allreduce(&mine, &best, 1, MPI_UINT64_T, MPI_MAX, MPI_COMM_WORLD);
+    if(best == 0)
     {
         if(rank == 0)
         {
@@ -353,6 +353,7 @@ bool resumeFromCheckpoint(SimState& state, const std::string& dir, int rank, int
         }
         return false;
     }
+    uint64_t common = best - 1; //Newest step any rank has
     int candidate = hasCheckpoint(dir, common) ? rank : size;
     int source;
     MPI_Allreduce(&candidate, &source, 1, MPI_INT, MPI_MIN, MPI_COMM_WORLD);

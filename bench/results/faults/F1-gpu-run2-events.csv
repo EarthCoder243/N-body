@@ -1,0 +1,654 @@
+1796371177.171,supervisor_start,laptop
+1796371177.360,worker_seen,192.168.73.10 DESKTOP-5H0S4S4 omp
+1796371177.461,worker_seen,192.168.73.11 laptop cuda
+1796371177.925,worker_seen,192.168.73.12 TheLaptop cuda
+1796371183.177,launch,3 workers DESKTOP-5H0S4S4/omp TheLaptop/cuda laptop/cuda
+1796371184.497,resume,No checkpoints on any rank, starting new
+1796371185.258,progress,progress step=10
+1796371185.732,rebalance,rebalance step=20 imbalance=1.383 rank0_count=5954
+1796371185.732,progress,progress step=20
+1796371186.113,progress,progress step=30
+1796371186.537,rebalance,rebalance step=40 imbalance=1.097 rank0_count=5249
+1796371186.538,progress,progress step=40
+1796371186.909,progress,progress step=50
+1796371187.286,progress,progress step=60
+1796371187.658,progress,progress step=70
+1796371188.036,progress,progress step=80
+1796371188.401,progress,progress step=90
+1796371188.815,rebalance,rebalance step=100 imbalance=1.078 rank0_count=5910
+1796371188.815,progress,progress step=100
+1796371189.242,progress,progress step=110
+1796371189.654,rebalance,rebalance step=120 imbalance=1.095 rank0_count=5175
+1796371189.654,progress,progress step=120
+1796371190.046,progress,progress step=130
+1796371190.461,rebalance,rebalance step=140 imbalance=1.069 rank0_count=4663
+1796371190.461,progress,progress step=140
+1796371190.853,progress,progress step=150
+1796371191.230,progress,progress step=160
+1796371191.596,progress,progress step=170
+1796371191.980,progress,progress step=180
+1796371192.351,progress,progress step=190
+1796371192.728,progress,progress step=200
+1796371193.146,progress,progress step=210
+1796371193.574,rebalance,rebalance step=220 imbalance=1.095 rank0_count=4975
+1796371193.575,progress,progress step=220
+1796371193.961,progress,progress step=230
+1796371194.354,progress,progress step=240
+1796371194.746,progress,progress step=250
+1796371195.175,rebalance,rebalance step=260 imbalance=1.065 rank0_count=6011
+1796371195.175,progress,progress step=260
+1796371195.582,progress,progress step=270
+1796371196.011,rebalance,rebalance step=280 imbalance=1.062 rank0_count=6230
+1796371196.011,progress,progress step=280
+1796371196.401,progress,progress step=290
+1796371196.832,rebalance,rebalance step=300 imbalance=1.058 rank0_count=6824
+1796371196.832,progress,progress step=300
+1796371197.262,progress,progress step=310
+1796371197.697,rebalance,rebalance step=320 imbalance=1.088 rank0_count=5981
+1796371197.697,progress,progress step=320
+1796371198.109,progress,progress step=330
+1796371198.536,rebalance,rebalance step=340 imbalance=1.073 rank0_count=6181
+1796371198.536,progress,progress step=340
+1796371198.945,progress,progress step=350
+1796371199.388,rebalance,rebalance step=360 imbalance=1.093 rank0_count=6706
+1796371199.388,progress,progress step=360
+1796371199.785,progress,progress step=370
+1796371200.213,rebalance,rebalance step=380 imbalance=1.097 rank0_count=5879
+1796371200.214,progress,progress step=380
+1796371200.605,progress,progress step=390
+1796371201.055,rebalance,rebalance step=400 imbalance=1.085 rank0_count=6141
+1796371201.055,progress,progress step=400
+1796371201.481,progress,progress step=410
+1796371201.910,rebalance,rebalance step=420 imbalance=1.116 rank0_count=6331
+1796371201.911,progress,progress step=420
+1796371202.309,progress,progress step=430
+1796371202.729,rebalance,rebalance step=440 imbalance=1.055 rank0_count=5877
+1796371202.729,progress,progress step=440
+1796371203.149,progress,progress step=450
+1796371203.594,rebalance,rebalance step=460 imbalance=1.136 rank0_count=6662
+1796371203.595,progress,progress step=460
+1796371204.005,progress,progress step=470
+1796371204.434,rebalance,rebalance step=480 imbalance=1.063 rank0_count=6294
+1796371204.434,progress,progress step=480
+1796371204.825,progress,progress step=490
+1796371205.221,progress,progress step=500
+1796371205.633,progress,progress step=510
+1796371206.032,progress,progress step=520
+1796371206.421,progress,progress step=530
+1796371206.845,rebalance,rebalance step=540 imbalance=1.059 rank0_count=5756
+1796371206.845,progress,progress step=540
+1796371207.225,progress,progress step=550
+1796371207.626,progress,progress step=560
+1796371208.021,progress,progress step=570
+1796371208.404,progress,progress step=580
+1796371208.802,progress,progress step=590
+1796371209.195,progress,progress step=600
+1796371209.639,progress,progress step=610
+1796371210.042,progress,progress step=620
+1796371210.436,progress,progress step=630
+1796371210.898,rebalance,rebalance step=640 imbalance=1.079 rank0_count=6064
+1796371210.898,progress,progress step=640
+1796371211.296,progress,progress step=650
+1796371211.693,progress,progress step=660
+1796371212.086,progress,progress step=670
+1796371212.475,progress,progress step=680
+1796371212.900,progress,progress step=690
+1796371213.339,rebalance,rebalance step=700 imbalance=1.111 rank0_count=6581
+1796371213.339,progress,progress step=700
+1796371213.781,progress,progress step=710
+1796371214.232,rebalance,rebalance step=720 imbalance=1.080 rank0_count=6620
+1796371214.232,progress,progress step=720
+1796371214.625,progress,progress step=730
+1796371215.030,progress,progress step=740
+1796371215.425,progress,progress step=750
+1796371215.824,progress,progress step=760
+1796371216.219,progress,progress step=770
+1796371216.640,progress,progress step=780
+1796371217.069,progress,progress step=790
+1796371217.536,rebalance,rebalance step=800 imbalance=1.106 rank0_count=5747
+1796371217.536,progress,progress step=800
+1796371217.941,progress,progress step=810
+1796371218.370,rebalance,rebalance step=820 imbalance=1.140 rank0_count=6541
+1796371218.370,progress,progress step=820
+1796371218.765,progress,progress step=830
+1796371219.214,rebalance,rebalance step=840 imbalance=1.073 rank0_count=5919
+1796371219.214,progress,progress step=840
+1796371219.609,progress,progress step=850
+1796371220.004,progress,progress step=860
+1796371220.388,progress,progress step=870
+1796371220.799,progress,progress step=880
+1796371221.193,progress,progress step=890
+1796371221.577,progress,progress step=900
+1796371222.011,progress,progress step=910
+1796371222.459,rebalance,rebalance step=920 imbalance=1.139 rank0_count=6814
+1796371222.459,progress,progress step=920
+1796371222.873,progress,progress step=930
+1796371223.282,progress,progress step=940
+1796371223.683,progress,progress step=950
+1796371224.137,rebalance,rebalance step=960 imbalance=1.072 rank0_count=6324
+1796371224.137,progress,progress step=960
+1796371224.521,progress,progress step=970
+1796371224.924,progress,progress step=980
+1796371225.321,progress,progress step=990
+1796371225.718,progress,progress step=1000
+1796371226.139,progress,progress step=1010
+1796371226.600,rebalance,rebalance step=1020 imbalance=1.113 rank0_count=6929
+1796371226.600,progress,progress step=1020
+1796371226.997,progress,progress step=1030
+1796371227.408,progress,progress step=1040
+1796371227.803,progress,progress step=1050
+1796371228.257,rebalance,rebalance step=1060 imbalance=1.061 rank0_count=6350
+1796371228.258,progress,progress step=1060
+1796371228.657,progress,progress step=1070
+1796371229.052,progress,progress step=1080
+1796371229.437,progress,progress step=1090
+1796371229.877,rebalance,rebalance step=1100 imbalance=1.084 rank0_count=5616
+1796371229.878,progress,progress step=1100
+1796371230.285,progress,progress step=1110
+1796371230.699,rebalance,rebalance step=1120 imbalance=1.074 rank0_count=6057
+1796371230.699,progress,progress step=1120
+1796371231.070,progress,progress step=1130
+1796371231.505,rebalance,rebalance step=1140 imbalance=1.111 rank0_count=5238
+1796371231.505,progress,progress step=1140
+1796371231.877,progress,progress step=1150
+1796371232.305,rebalance,rebalance step=1160 imbalance=1.080 rank0_count=5931
+1796371232.305,progress,progress step=1160
+1796371232.690,progress,progress step=1170
+1796371233.072,progress,progress step=1180
+1796371233.449,progress,progress step=1190
+1796371233.850,progress,progress step=1200
+1796371234.277,progress,progress step=1210
+1796371234.698,rebalance,rebalance step=1220 imbalance=1.055 rank0_count=5532
+1796371234.699,progress,progress step=1220
+1796371235.101,progress,progress step=1230
+1796371235.484,progress,progress step=1240
+1796371235.881,progress,progress step=1250
+1796371236.280,progress,progress step=1260
+1796371236.657,progress,progress step=1270
+1796371237.069,rebalance,rebalance step=1280 imbalance=1.086 rank0_count=6016
+1796371237.069,progress,progress step=1280
+1796371237.457,progress,progress step=1290
+1796371237.871,rebalance,rebalance step=1300 imbalance=1.070 rank0_count=5491
+1796371237.871,progress,progress step=1300
+1796371238.285,progress,progress step=1310
+1796371238.703,rebalance,rebalance step=1320 imbalance=1.080 rank0_count=5895
+1796371238.703,progress,progress step=1320
+1796371239.097,progress,progress step=1330
+1796371241.726,exit,205
+1796371244.227,worker_lost,192.168.73.12 TheLaptop
+1796371244.845,worker_seen,192.168.73.12 TheLaptop cuda
+1796371250.233,launch,3 workers DESKTOP-5H0S4S4/omp TheLaptop/cuda laptop/cuda
+1796371253.169,resume,Resumed at step 1300 from rank 0's checkpoint
+1796371253.846,progress,progress step=1310
+1796371254.310,rebalance,rebalance step=1320 imbalance=1.344 rank0_count=5588
+1796371254.310,progress,progress step=1320
+1796371254.681,progress,progress step=1330
+1796371255.052,progress,progress step=1340
+1796371255.412,progress,progress step=1350
+1796371255.808,progress,progress step=1360
+1796371256.172,progress,progress step=1370
+1796371256.589,rebalance,rebalance step=1380 imbalance=1.120 rank0_count=4763
+1796371256.589,progress,progress step=1380
+1796371256.966,progress,progress step=1390
+1796371257.381,rebalance,rebalance step=1400 imbalance=1.059 rank0_count=4362
+1796371257.381,progress,progress step=1400
+1796371257.797,progress,progress step=1410
+1796371258.199,rebalance,rebalance step=1420 imbalance=1.072 rank0_count=4802
+1796371258.200,progress,progress step=1420
+1796371258.577,progress,progress step=1430
+1796371258.994,rebalance,rebalance step=1440 imbalance=1.076 rank0_count=4746
+1796371258.994,progress,progress step=1440
+1796371259.365,progress,progress step=1450
+1796371259.771,rebalance,rebalance step=1460 imbalance=1.054 rank0_count=5103
+1796371259.771,progress,progress step=1460
+1796371260.149,progress,progress step=1470
+1796371260.516,progress,progress step=1480
+1796371260.871,progress,progress step=1490
+1796371261.266,rebalance,rebalance step=1500 imbalance=1.078 rank0_count=5843
+1796371261.267,progress,progress step=1500
+1796371261.685,progress,progress step=1510
+1796371262.060,progress,progress step=1520
+1796371262.440,progress,progress step=1530
+1796371262.849,rebalance,rebalance step=1540 imbalance=1.063 rank0_count=5776
+1796371262.849,progress,progress step=1540
+1796371263.225,progress,progress step=1550
+1796371263.597,progress,progress step=1560
+1796371264.000,progress,progress step=1570
+1796371264.429,rebalance,rebalance step=1580 imbalance=1.093 rank0_count=6400
+1796371264.429,progress,progress step=1580
+1796371264.850,progress,progress step=1590
+1796371265.282,rebalance,rebalance step=1600 imbalance=1.083 rank0_count=6597
+1796371265.282,progress,progress step=1600
+1796371265.717,progress,progress step=1610
+1796371266.151,rebalance,rebalance step=1620 imbalance=1.056 rank0_count=6104
+1796371266.151,progress,progress step=1620
+1796371266.549,progress,progress step=1630
+1796371266.935,progress,progress step=1640
+1796371267.335,progress,progress step=1650
+1796371267.720,progress,progress step=1660
+1796371268.119,progress,progress step=1670
+1796371268.517,progress,progress step=1680
+1796371268.908,progress,progress step=1690
+1796371269.339,rebalance,rebalance step=1700 imbalance=1.050 rank0_count=5700
+1796371269.340,progress,progress step=1700
+1796371269.753,progress,progress step=1710
+1796371270.170,rebalance,rebalance step=1720 imbalance=1.061 rank0_count=6466
+1796371270.170,progress,progress step=1720
+1796371270.574,progress,progress step=1730
+1796371270.960,progress,progress step=1740
+1796371271.357,progress,progress step=1750
+1796371271.786,rebalance,rebalance step=1760 imbalance=1.052 rank0_count=6722
+1796371271.786,progress,progress step=1760
+1796371272.200,progress,progress step=1770
+1796371272.592,progress,progress step=1780
+1796371272.997,progress,progress step=1790
+1796371273.454,rebalance,rebalance step=1800 imbalance=1.056 rank0_count=6131
+1796371273.454,progress,progress step=1800
+1796371273.866,progress,progress step=1810
+1796371274.256,progress,progress step=1820
+1796371274.637,progress,progress step=1830
+1796371275.037,progress,progress step=1840
+1796371275.415,progress,progress step=1850
+1796371275.807,progress,progress step=1860
+1796371276.203,progress,progress step=1870
+1796371276.623,rebalance,rebalance step=1880 imbalance=1.055 rank0_count=6513
+1796371276.624,progress,progress step=1880
+1796371277.009,progress,progress step=1890
+1796371277.405,progress,progress step=1900
+1796371277.838,progress,progress step=1910
+1796371278.243,progress,progress step=1920
+1796371278.634,progress,progress step=1930
+1796371279.032,progress,progress step=1940
+1796371279.414,progress,progress step=1950
+1796371279.799,progress,progress step=1960
+1796371280.189,progress,progress step=1970
+1796371280.589,progress,progress step=1980
+1796371280.981,progress,progress step=1990
+1796371281.370,progress,progress step=2000
+1796371282.794,progress,progress step=2010
+1796371283.198,progress,progress step=2020
+1796371283.601,progress,progress step=2030
+1796371284.043,rebalance,rebalance step=2040 imbalance=1.068 rank0_count=6941
+1796371284.043,progress,progress step=2040
+1796371284.451,progress,progress step=2050
+1796371284.852,progress,progress step=2060
+1796371285.246,progress,progress step=2070
+1796371285.672,rebalance,rebalance step=2080 imbalance=1.089 rank0_count=6098
+1796371285.673,progress,progress step=2080
+1796371286.048,progress,progress step=2090
+1796371286.470,rebalance,rebalance step=2100 imbalance=1.061 rank0_count=6517
+1796371286.471,progress,progress step=2100
+1796371286.913,progress,progress step=2110
+1796371287.349,rebalance,rebalance step=2120 imbalance=1.053 rank0_count=6085
+1796371287.350,progress,progress step=2120
+1796371287.740,progress,progress step=2130
+1796371288.145,progress,progress step=2140
+1796371288.524,progress,progress step=2150
+1796371288.907,progress,progress step=2160
+1796371289.282,progress,progress step=2170
+1796371289.683,progress,progress step=2180
+1796371290.063,progress,progress step=2190
+1796371290.437,progress,progress step=2200
+1796371290.851,progress,progress step=2210
+1796371291.243,progress,progress step=2220
+1796371291.617,progress,progress step=2230
+1796371292.008,progress,progress step=2240
+1796371292.418,progress,progress step=2250
+1796371292.801,progress,progress step=2260
+1796371293.176,progress,progress step=2270
+1796371293.584,progress,progress step=2280
+1796371293.969,progress,progress step=2290
+1796371294.357,progress,progress step=2300
+1796371294.772,progress,progress step=2310
+1796371295.162,progress,progress step=2320
+1796371295.554,progress,progress step=2330
+1796371295.936,progress,progress step=2340
+1796371296.343,progress,progress step=2350
+1796371296.754,progress,progress step=2360
+1796371297.135,progress,progress step=2370
+1796371297.552,progress,progress step=2380
+1796371297.960,progress,progress step=2390
+1796371298.390,rebalance,rebalance step=2400 imbalance=1.070 rank0_count=6630
+1796371298.391,progress,progress step=2400
+1796371298.811,progress,progress step=2410
+1796371299.259,rebalance,rebalance step=2420 imbalance=1.163 rank0_count=5219
+1796371299.259,progress,progress step=2420
+1796371299.625,progress,progress step=2430
+1796371300.022,rebalance,rebalance step=2440 imbalance=1.100 rank0_count=6155
+1796371300.022,progress,progress step=2440
+1796371300.406,progress,progress step=2450
+1796371300.821,rebalance,rebalance step=2460 imbalance=1.066 rank0_count=5661
+1796371300.821,progress,progress step=2460
+1796371301.205,progress,progress step=2470
+1796371301.603,progress,progress step=2480
+1796371301.998,progress,progress step=2490
+1796371302.426,rebalance,rebalance step=2500 imbalance=1.096 rank0_count=6735
+1796371302.427,progress,progress step=2500
+1796371302.845,progress,progress step=2510
+1796371303.238,progress,progress step=2520
+1796371303.629,progress,progress step=2530
+1796371304.024,progress,progress step=2540
+1796371304.427,progress,progress step=2550
+1796371304.850,rebalance,rebalance step=2560 imbalance=1.073 rank0_count=6070
+1796371304.851,progress,progress step=2560
+1796371305.242,progress,progress step=2570
+1796371305.703,rebalance,rebalance step=2580 imbalance=1.124 rank0_count=6871
+1796371305.703,progress,progress step=2580
+1796371306.121,progress,progress step=2590
+1796371306.520,progress,progress step=2600
+1796371306.981,progress,progress step=2610
+1796371307.399,progress,progress step=2620
+1796371307.817,progress,progress step=2630
+1796371308.257,rebalance,rebalance step=2640 imbalance=1.081 rank0_count=6383
+1796371308.257,progress,progress step=2640
+1796371308.661,progress,progress step=2650
+1796371309.083,rebalance,rebalance step=2660 imbalance=1.053 rank0_count=5868
+1796371309.084,progress,progress step=2660
+1796371309.457,progress,progress step=2670
+1796371309.836,progress,progress step=2680
+1796371310.208,progress,progress step=2690
+1796371310.591,progress,progress step=2700
+1796371311.000,progress,progress step=2710
+1796371311.417,rebalance,rebalance step=2720 imbalance=1.081 rank0_count=5287
+1796371311.417,progress,progress step=2720
+1796371311.797,progress,progress step=2730
+1796371312.198,rebalance,rebalance step=2740 imbalance=1.054 rank0_count=6179
+1796371312.198,progress,progress step=2740
+1796371312.594,progress,progress step=2750
+1796371313.032,rebalance,rebalance step=2760 imbalance=1.061 rank0_count=6548
+1796371313.032,progress,progress step=2760
+1796371313.437,progress,progress step=2770
+1796371313.832,progress,progress step=2780
+1796371314.217,progress,progress step=2790
+1796371314.686,rebalance,rebalance step=2800 imbalance=1.070 rank0_count=6827
+1796371314.686,progress,progress step=2800
+1796371315.114,progress,progress step=2810
+1796371315.532,rebalance,rebalance step=2820 imbalance=1.101 rank0_count=5928
+1796371315.533,progress,progress step=2820
+1796371315.922,progress,progress step=2830
+1796371316.340,rebalance,rebalance step=2840 imbalance=1.055 rank0_count=6618
+1796371316.340,progress,progress step=2840
+1796371316.729,progress,progress step=2850
+1796371317.119,progress,progress step=2860
+1796371317.519,progress,progress step=2870
+1796371317.953,rebalance,rebalance step=2880 imbalance=1.087 rank0_count=5797
+1796371317.954,progress,progress step=2880
+1796371318.338,progress,progress step=2890
+1796371318.763,rebalance,rebalance step=2900 imbalance=1.056 rank0_count=5815
+1796371318.763,progress,progress step=2900
+1796371319.173,progress,progress step=2910
+1796371319.585,rebalance,rebalance step=2920 imbalance=1.105 rank0_count=5050
+1796371319.585,progress,progress step=2920
+1796371319.981,progress,progress step=2930
+1796371320.386,progress,progress step=2940
+1796371320.777,progress,progress step=2950
+1796371321.173,progress,progress step=2960
+1796371321.556,progress,progress step=2970
+1796371322.003,rebalance,rebalance step=2980 imbalance=1.069 rank0_count=4533
+1796371322.003,progress,progress step=2980
+1796371322.389,progress,progress step=2990
+1796371322.792,rebalance,rebalance step=3000 imbalance=1.094 rank0_count=5111
+1796371322.792,progress,progress step=3000
+1796371323.202,progress,progress step=3010
+1796371323.626,rebalance,rebalance step=3020 imbalance=1.066 rank0_count=5585
+1796371323.627,progress,progress step=3020
+1796371324.025,progress,progress step=3030
+1796371324.448,rebalance,rebalance step=3040 imbalance=1.114 rank0_count=4792
+1796371324.448,progress,progress step=3040
+1796371324.825,progress,progress step=3050
+1796371325.247,rebalance,rebalance step=3060 imbalance=1.054 rank0_count=4983
+1796371325.247,progress,progress step=3060
+1796371325.629,progress,progress step=3070
+1796371326.005,progress,progress step=3080
+1796371326.372,progress,progress step=3090
+1796371326.770,rebalance,rebalance step=3100 imbalance=1.124 rank0_count=6013
+1796371326.770,progress,progress step=3100
+1796371327.198,progress,progress step=3110
+1796371327.579,progress,progress step=3120
+1796371327.956,progress,progress step=3130
+1796371328.377,rebalance,rebalance step=3140 imbalance=1.064 rank0_count=6253
+1796371328.377,progress,progress step=3140
+1796371328.761,progress,progress step=3150
+1796371329.185,rebalance,rebalance step=3160 imbalance=1.078 rank0_count=5645
+1796371329.185,progress,progress step=3160
+1796371329.577,progress,progress step=3170
+1796371329.964,progress,progress step=3180
+1796371330.337,progress,progress step=3190
+1796371330.743,rebalance,rebalance step=3200 imbalance=1.068 rank0_count=6183
+1796371330.743,progress,progress step=3200
+1796371331.145,progress,progress step=3210
+1796371331.568,rebalance,rebalance step=3220 imbalance=1.085 rank0_count=5542
+1796371331.568,progress,progress step=3220
+1796371331.965,progress,progress step=3230
+1796371332.369,rebalance,rebalance step=3240 imbalance=1.056 rank0_count=5687
+1796371332.369,progress,progress step=3240
+1796371332.761,progress,progress step=3250
+1796371333.133,progress,progress step=3260
+1796371333.501,progress,progress step=3270
+1796371333.873,progress,progress step=3280
+1796371334.259,progress,progress step=3290
+1796371334.666,rebalance,rebalance step=3300 imbalance=1.053 rank0_count=5300
+1796371334.666,progress,progress step=3300
+1796371335.060,progress,progress step=3310
+1796371335.437,progress,progress step=3320
+1796371335.799,progress,progress step=3330
+1796371336.227,rebalance,rebalance step=3340 imbalance=1.144 rank0_count=6121
+1796371336.227,progress,progress step=3340
+1796371336.617,progress,progress step=3350
+1796371337.005,progress,progress step=3360
+1796371337.391,progress,progress step=3370
+1796371337.841,rebalance,rebalance step=3380 imbalance=1.081 rank0_count=6989
+1796371337.841,progress,progress step=3380
+1796371338.241,progress,progress step=3390
+1796371338.685,rebalance,rebalance step=3400 imbalance=1.069 rank0_count=6358
+1796371338.685,progress,progress step=3400
+1796371339.130,progress,progress step=3410
+1796371339.562,progress,progress step=3420
+1796371339.957,progress,progress step=3430
+1796371340.403,rebalance,rebalance step=3440 imbalance=1.090 rank0_count=6989
+1796371340.403,progress,progress step=3440
+1796371340.802,progress,progress step=3450
+1796371341.233,rebalance,rebalance step=3460 imbalance=1.091 rank0_count=6165
+1796371341.233,progress,progress step=3460
+1796371341.617,progress,progress step=3470
+1796371342.015,progress,progress step=3480
+1796371342.396,progress,progress step=3490
+1796371342.791,progress,progress step=3500
+1796371343.209,progress,progress step=3510
+1796371343.607,progress,progress step=3520
+1796371343.998,progress,progress step=3530
+1796371344.415,rebalance,rebalance step=3540 imbalance=1.065 rank0_count=6183
+1796371344.415,progress,progress step=3540
+1796371344.813,progress,progress step=3550
+1796371345.205,progress,progress step=3560
+1796371345.596,progress,progress step=3570
+1796371345.988,progress,progress step=3580
+1796371346.379,progress,progress step=3590
+1796371346.764,progress,progress step=3600
+1796371347.180,progress,progress step=3610
+1796371347.590,progress,progress step=3620
+1796371347.969,progress,progress step=3630
+1796371348.442,rebalance,rebalance step=3640 imbalance=1.084 rank0_count=6758
+1796371348.442,progress,progress step=3640
+1796371348.877,progress,progress step=3650
+1796371349.331,rebalance,rebalance step=3660 imbalance=1.077 rank0_count=6648
+1796371349.332,progress,progress step=3660
+1796371349.729,progress,progress step=3670
+1796371350.180,rebalance,rebalance step=3680 imbalance=1.068 rank0_count=6474
+1796371350.181,progress,progress step=3680
+1796371350.586,progress,progress step=3690
+1796371351.038,rebalance,rebalance step=3700 imbalance=1.073 rank0_count=6607
+1796371351.038,progress,progress step=3700
+1796371351.473,progress,progress step=3710
+1796371351.906,rebalance,rebalance step=3720 imbalance=1.070 rank0_count=6627
+1796371351.907,progress,progress step=3720
+1796371352.305,progress,progress step=3730
+1796371352.696,progress,progress step=3740
+1796371353.101,progress,progress step=3750
+1796371353.517,progress,progress step=3760
+1796371353.908,progress,progress step=3770
+1796371354.346,rebalance,rebalance step=3780 imbalance=1.053 rank0_count=6148
+1796371354.347,progress,progress step=3780
+1796371354.729,progress,progress step=3790
+1796371355.163,rebalance,rebalance step=3800 imbalance=1.069 rank0_count=6821
+1796371355.163,progress,progress step=3800
+1796371355.597,progress,progress step=3810
+1796371356.049,rebalance,rebalance step=3820 imbalance=1.083 rank0_count=6093
+1796371356.049,progress,progress step=3820
+1796371356.442,progress,progress step=3830
+1796371356.857,progress,progress step=3840
+1796371357.244,progress,progress step=3850
+1796371357.654,rebalance,rebalance step=3860 imbalance=1.073 rank0_count=6063
+1796371357.654,progress,progress step=3860
+1796371358.053,progress,progress step=3870
+1796371358.491,rebalance,rebalance step=3880 imbalance=1.069 rank0_count=5448
+1796371358.491,progress,progress step=3880
+1796371358.857,progress,progress step=3890
+1796371359.228,progress,progress step=3900
+1796371359.646,progress,progress step=3910
+1796371360.020,progress,progress step=3920
+1796371360.391,progress,progress step=3930
+1796371360.825,rebalance,rebalance step=3940 imbalance=1.055 rank0_count=5591
+1796371360.825,progress,progress step=3940
+1796371361.224,progress,progress step=3950
+1796371361.652,rebalance,rebalance step=3960 imbalance=1.128 rank0_count=6731
+1796371361.652,progress,progress step=3960
+1796371362.057,progress,progress step=3970
+1796371362.514,rebalance,rebalance step=3980 imbalance=1.050 rank0_count=6436
+1796371362.515,progress,progress step=3980
+1796371362.901,progress,progress step=3990
+1796371363.344,rebalance,rebalance step=4000 imbalance=1.093 rank0_count=7117
+1796371363.344,progress,progress step=4000
+1796371363.761,progress,progress step=4010
+1796371364.191,rebalance,rebalance step=4020 imbalance=1.075 rank0_count=6404
+1796371364.191,progress,progress step=4020
+1796371364.593,progress,progress step=4030
+1796371365.029,rebalance,rebalance step=4040 imbalance=1.083 rank0_count=6605
+1796371365.029,progress,progress step=4040
+1796371365.466,progress,progress step=4050
+1796371365.897,rebalance,rebalance step=4060 imbalance=1.051 rank0_count=6974
+1796371365.897,progress,progress step=4060
+1796371366.321,progress,progress step=4070
+1796371366.733,progress,progress step=4080
+1796371367.132,progress,progress step=4090
+1796371367.590,rebalance,rebalance step=4100 imbalance=1.076 rank0_count=6383
+1796371367.590,progress,progress step=4100
+1796371368.001,progress,progress step=4110
+1796371368.392,progress,progress step=4120
+1796371368.777,progress,progress step=4130
+1796371369.200,rebalance,rebalance step=4140 imbalance=1.059 rank0_count=5804
+1796371369.200,progress,progress step=4140
+1796371369.581,progress,progress step=4150
+1796371369.971,progress,progress step=4160
+1796371370.357,progress,progress step=4170
+1796371370.790,rebalance,rebalance step=4180 imbalance=1.097 rank0_count=5106
+1796371370.791,progress,progress step=4180
+1796371371.157,progress,progress step=4190
+1796371371.572,rebalance,rebalance step=4200 imbalance=1.099 rank0_count=5845
+1796371371.573,progress,progress step=4200
+1796371371.985,progress,progress step=4210
+1796371372.401,rebalance,rebalance step=4220 imbalance=1.078 rank0_count=5999
+1796371372.402,progress,progress step=4220
+1796371372.801,progress,progress step=4230
+1796371373.188,progress,progress step=4240
+1796371373.579,progress,progress step=4250
+1796371373.992,rebalance,rebalance step=4260 imbalance=1.067 rank0_count=6527
+1796371373.992,progress,progress step=4260
+1796371374.381,progress,progress step=4270
+1796371374.794,rebalance,rebalance step=4280 imbalance=1.142 rank0_count=5420
+1796371374.795,progress,progress step=4280
+1796371375.173,progress,progress step=4290
+1796371375.587,rebalance,rebalance step=4300 imbalance=1.063 rank0_count=6327
+1796371375.587,progress,progress step=4300
+1796371376.013,progress,progress step=4310
+1796371376.449,rebalance,rebalance step=4320 imbalance=1.089 rank0_count=6843
+1796371376.450,progress,progress step=4320
+1796371376.846,progress,progress step=4330
+1796371377.288,rebalance,rebalance step=4340 imbalance=1.097 rank0_count=5971
+1796371377.288,progress,progress step=4340
+1796371377.661,progress,progress step=4350
+1796371378.047,progress,progress step=4360
+1796371378.443,progress,progress step=4370
+1796371378.825,progress,progress step=4380
+1796371379.221,progress,progress step=4390
+1796371379.609,progress,progress step=4400
+1796371380.036,progress,progress step=4410
+1796371380.431,progress,progress step=4420
+1796371380.813,progress,progress step=4430
+1796371381.214,progress,progress step=4440
+1796371381.601,progress,progress step=4450
+1796371381.987,progress,progress step=4460
+1796371382.377,progress,progress step=4470
+1796371382.764,progress,progress step=4480
+1796371383.156,progress,progress step=4490
+1796371383.620,rebalance,rebalance step=4500 imbalance=1.121 rank0_count=7031
+1796371383.620,progress,progress step=4500
+1796371384.049,progress,progress step=4510
+1796371384.491,rebalance,rebalance step=4520 imbalance=1.060 rank0_count=6510
+1796371384.491,progress,progress step=4520
+1796371384.889,progress,progress step=4530
+1796371385.283,progress,progress step=4540
+1796371385.674,progress,progress step=4550
+1796371386.117,rebalance,rebalance step=4560 imbalance=1.057 rank0_count=6835
+1796371386.117,progress,progress step=4560
+1796371386.521,progress,progress step=4570
+1796371386.945,rebalance,rebalance step=4580 imbalance=1.068 rank0_count=6225
+1796371386.946,progress,progress step=4580
+1796371387.357,progress,progress step=4590
+1796371387.816,rebalance,rebalance step=4600 imbalance=1.057 rank0_count=5981
+1796371387.816,progress,progress step=4600
+1796371388.246,progress,progress step=4610
+1796371388.695,rebalance,rebalance step=4620 imbalance=1.078 rank0_count=6202
+1796371388.695,progress,progress step=4620
+1796371389.121,progress,progress step=4630
+1796371389.552,progress,progress step=4640
+1796371389.982,progress,progress step=4650
+1796371390.467,rebalance,rebalance step=4660 imbalance=1.125 rank0_count=5215
+1796371390.467,progress,progress step=4660
+1796371390.883,progress,progress step=4670
+1796371391.304,progress,progress step=4680
+1796371391.697,progress,progress step=4690
+1796371392.128,rebalance,rebalance step=4700 imbalance=1.097 rank0_count=5818
+1796371392.129,progress,progress step=4700
+1796371392.561,progress,progress step=4710
+1796371392.997,rebalance,rebalance step=4720 imbalance=1.147 rank0_count=7043
+1796371392.997,progress,progress step=4720
+1796371393.408,progress,progress step=4730
+1796371393.865,rebalance,rebalance step=4740 imbalance=1.070 rank0_count=6342
+1796371393.866,progress,progress step=4740
+1796371394.245,progress,progress step=4750
+1796371394.641,progress,progress step=4760
+1796371395.042,progress,progress step=4770
+1796371395.478,rebalance,rebalance step=4780 imbalance=1.083 rank0_count=6819
+1796371395.478,progress,progress step=4780
+1796371395.897,progress,progress step=4790
+1796371396.292,progress,progress step=4800
+1796371396.829,progress,progress step=4810
+1796371397.273,rebalance,rebalance step=4820 imbalance=1.078 rank0_count=6094
+1796371397.274,progress,progress step=4820
+1796371397.653,progress,progress step=4830
+1796371398.054,progress,progress step=4840
+1796371398.446,progress,progress step=4850
+1796371398.844,progress,progress step=4860
+1796371399.222,progress,progress step=4870
+1796371399.645,rebalance,rebalance step=4880 imbalance=1.057 rank0_count=6309
+1796371399.645,progress,progress step=4880
+1796371400.033,progress,progress step=4890
+1796371400.457,rebalance,rebalance step=4900 imbalance=1.125 rank0_count=5331
+1796371400.457,progress,progress step=4900
+1796371400.860,progress,progress step=4910
+1796371401.281,rebalance,rebalance step=4920 imbalance=1.072 rank0_count=5857
+1796371401.282,progress,progress step=4920
+1796371401.677,progress,progress step=4930
+1796371402.096,rebalance,rebalance step=4940 imbalance=1.060 rank0_count=5927
+1796371402.096,progress,progress step=4940
+1796371402.484,progress,progress step=4950
+1796371402.906,rebalance,rebalance step=4960 imbalance=1.054 rank0_count=5718
+1796371402.906,progress,progress step=4960
+1796371403.292,progress,progress step=4970
+1796371403.705,rebalance,rebalance step=4980 imbalance=1.092 rank0_count=6155
+1796371403.705,progress,progress step=4980
+1796371404.097,progress,progress step=4990
+1796371404.477,progress,progress step=5000
+1796371404.848,exit,0
+1796371404.848,job_done,

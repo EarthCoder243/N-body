@@ -1,0 +1,5 @@
+1796370937.882020847,F1,1,docker kill e7dcd1c12ca4
+1796371238.824833336,F1,2,docker kill f5a1dc3db61b
+1796371531.24123924,F1,3,docker kill 04615613282e
+1796372673.737971370,F2,1,node TheLaptop going down
+1796375761.843103799,F6,3,stopping docker on leader TheLaptop

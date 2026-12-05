@@ -19,6 +19,9 @@ JOB_ARGS = os.environ.get("JOB_ARGS", "-n 20000 --steps 1000 --ckpt-every 50").s
 RANK0_NODE = os.environ.get("RANK0_NODE", "") #Node whose worker becomes rank 0 
 SCALE_OUT = os.environ.get("SCALE_OUT", "1") == "1" #Relaunch to include newly joined worker
 PROGRESS_EVERY = os.environ.get("PROGRESS_EVERY", "10")
+BREAKER_FAILS = int(os.environ.get("BREAKER_FAILS", "3")) #failed launches in a row before the circuit opens
+BREAKER_COOLDOWN = float(os.environ.get("BREAKER_COOLDOWN", "60")) #seconds the circuit stays open before one test launch
+HEALTHY_AFTER = float(os.environ.get("HEALTHY_AFTER", "30")) #a launch running this long counts as a success
 BINARY = "/opt/nbody/nbody-mpi"
 CKPT_DIR = "/var/lib/nbody/ckpt" #Each container's entrypoint points this at its own folder
 EVENTS_FILE = os.path.join(CKPT_DIR, "supervisor-events.csv")
@@ -121,7 +124,7 @@ def stop(proc):
             pass
         proc.wait()
 
-def run_job(live):
+def run_job(live, half_open):
     cmd, order = build_command(live)
     log_event("launch", "%d workers %s" % (len(order), " ".join(w["node"] + "/" + w["backend"] for ip, w in order)))
     proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
@@ -130,8 +133,14 @@ def run_job(live):
     reader.start()
 
     result = None
+    start = time.time()
+    healthy = False
     while proc.poll() is None:
         time.sleep(0.5)
+        if not healthy and time.time() - start >= HEALTHY_AFTER:
+            healthy = True
+            if half_open:
+                log_event("circuit_closed", "test launch healthy")
         current = live_workers()
         lost = [ip for ip in live if ip not in current]
         joined = [ip for ip in current if ip not in live]
@@ -149,17 +158,30 @@ def run_job(live):
     log_event("exit", str(proc.returncode))
     if result is None:
         result = "done" if proc.returncode == 0 else "failed"
-    return result
+    return result, healthy #this now returns whether the launch was healthy
 
 def main():
     threading.Thread(target=listen_heartbeats, daemon=True).start()
     log_event("supervisor_start", socket.gethostname())
+    failures = 0 #tracks the number of failed launches in a row
     while True:
         live = wait_for_workers()
-        if run_job(live) == "done":
+        half_open = failures >= BREAKER_FAILS
+        if half_open:
+            log_event("half_open", "test launch after %d failures" % failures)
+        result, healthy = run_job(live, half_open)
+        if result == "done":
             log_event("job_done")
             while True: #Stays up so logs remain, restart would just resume finished job and exit
                 time.sleep(3600)
+        #a healthy launch resets the count; only launches that fail early count as failures
+        if healthy:
+            failures = 0
+        elif result == "failed":
+            failures += 1
+            if failures >= BREAKER_FAILS:
+                log_event("circuit_open", "%d failures in a row, waiting %.0f s" % (failures, BREAKER_COOLDOWN))
+                time.sleep(BREAKER_COOLDOWN)
         time.sleep(1)
 
 if __name__ == "__main__":

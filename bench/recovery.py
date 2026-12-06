@@ -89,7 +89,7 @@ def contentionRun(name, events, faults):
     prev = base
     reaction = None
     for r in post:
-        if r[2] < 0.8 * prev: #First rebalance that cuts the node's share by more than 20%
+        if r[2] < 0.8 * prev: 
             reaction = r
             break
         prev = r[2]

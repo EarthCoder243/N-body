@@ -68,7 +68,7 @@ def poll():
         for name, ip in AGENTS.items():
             try:
                 t0 = time.time()
-                st = call(ip, "/status")
+                st = call(ip, "/status", timeout=4)
                 t1 = time.time()
                 samples = offsets.setdefault(name, [])
                 samples.append(st["time"] - (t0 + t1) / 2)

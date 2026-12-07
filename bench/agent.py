@@ -64,13 +64,15 @@ def supervisor():
     return run("docker ps -q -f name=nbody_supervisor").strip()
 
 def status():
-    return {
+    start = time.time()
+    st = {
         "host": socket.gethostname(),
-        "time": time.time(),
         "containers": run("docker ps --format '{{.Names}} {{.Status}}' -f name=nbody").splitlines(),
         "nodes": run("docker node ls --format '{{.Hostname}} {{.Status}} {{.ManagerStatus}}'", 5).splitlines(),
         "supervisor_here": bool(supervisor()),
     }
+    st["time"] = (start + time.time()) / 2
+    return st
 
 def events(since):
     #New supervisor events, only on the node running the supervisor

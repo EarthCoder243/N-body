@@ -1,0 +1,4 @@
+ID                            HOSTNAME          STATUS    AVAILABILITY   MANAGER STATUS   ENGINE VERSION
+kavnx5i4fu365zkmatj9cbkwd     DESKTOP-5H0S4S4   Ready     Active         Leader           29.10.1
+1puz4cnrompy6ykgx32yx72v0     TheLaptop         Ready     Active         Reachable        29.10.1
+kkyqyhri0burzicib85x6dsdm *   laptop            Ready     Active         Reachable        29.10.1

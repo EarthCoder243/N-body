@@ -6,6 +6,8 @@ import os
 import subprocess
 import threading
 import time
+import re
+
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
@@ -18,6 +20,7 @@ PORT = int(os.environ.get("DASHBOARD_PORT", "8800"))
 MANAGER_IPS = os.environ.get("MANAGER_IPS", ",".join(dict.fromkeys(AGENTS.values())))
 SUBNET = os.environ.get("LAN_SUBNET", "192.168.73.0/24")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SESSION = os.environ.get("SESSION", time.strftime("%m%d")) #Results folder for this session: bench/results/<SESSION>/faults
 
 #What each node should have; a node not listed here gets only the common checks
 EXPECT = {
@@ -227,6 +230,33 @@ def stop():
         lines.append(f"{n}: " + (out.strip() if out else "agent unreachable"))
     return "\n".join(lines)
 
+def save_run(name):
+    #Saves the supervisor's events, its log and the node list as bench/results/<SESSION>/faults/<name>*
+    if not re.fullmatch(r"[\w.-]+", name):
+        return f"bad run name '{name}'"
+    with lock:
+        agents = dict(state["agents"])
+    sup = next((n for n, a in agents.items() if a.get("supervisor_here")), None)
+    if not sup:
+        return "no supervisor running: deploy first, or wait for it to come back after F5"
+    folder = os.path.join(ROOT, "bench", "results", SESSION, "faults")
+    files = {f"{name}-events.csv": "events", f"{name}.log": "log", f"{name}-nodes.txt": "nodes"}
+    if any(os.path.exists(os.path.join(folder, f)) for f in files):
+        return f"{name} is already saved in bench/results/{SESSION}/faults: change the name"
+    try:
+        data = call(AGENTS[sup], "/runlog", timeout=90)
+    except Exception as e:
+        return f"reading the run from {sup} failed ({e})"
+    if not data["events"].strip():
+        return f"{sup} returned no events: nothing saved"
+    os.makedirs(folder, exist_ok=True)
+    for f, key in files.items():
+        with open(os.path.join(folder, f), "w", newline="\n") as out:
+            out.write(data[key])
+    events = data["events"].count("\n")
+    lines = data["log"].count("\n")
+    return f"saved {name} from {sup} to bench/results/{SESSION}/faults ({events} events, {lines} log lines)"
+
 class Handler(BaseHTTPRequestHandler):
     def reply(self, body, kind="application/json"):
         data = body.encode()
@@ -265,6 +295,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(json.dumps(deploy(self.body())))
         if url.path == "/api/stop":
             return self.reply(json.dumps(stop()))
+        if url.path == "/api/save":
+            return self.reply(json.dumps(save_run(query.get("name", [""])[0])))
         if url.path != "/api/fault":
             return self.send_error(404)
         fault = query.get("id", [""])[0]
@@ -388,6 +420,8 @@ button.act:hover,button.danger:hover{filter:brightness(1.3)}
     <button onclick="fault('F5')">F5 shut down supervisor node</button>
     <button onclick="fault('F6')">F6 stop Docker on leader</button>
     <button class="safe" onclick="fault('F6-restore')">F6 restart Docker</button>
+    <span class="muted">Save as</span><input id="save" style="width:120px" placeholder="F1-gpu-run1">
+    <button class="act" onclick="saveRun()">Save run</button>
   </div>
   <div id="log"></div>
 </div>
@@ -447,6 +481,7 @@ async function deploy(){
   slog(await r.json());
 }
 async function stopWipe(){
+  if (!saved && !confirm(`${$('save').value} hasn't been saved. Stop and wipe anyway?`)) return;
   if (!confirm('Remove the nbody stack and delete the checkpoint volume on every node?')) return;
   slog('stopping the stack and wiping checkpoints...');
   const r = await fetch('/api/stop', {method: 'POST'});
@@ -594,10 +629,19 @@ async function particles(){
   } finally { busy = false; }
 }
 
+const SAVE_NAMES = {'F1-GPU':'F1-gpu', 'F1-CPU':'F1-cpu', 'F2':'F2', 'F4':'F4', 'F5':'F5', 'F6':'F6'};
+let saved = true;
 async function fault(id){
   if (!id.endsWith('stop') && !id.endsWith('restore') && !confirm(`Inject ${id}, run ${$('run').value}?`)) return;
+  if (SAVE_NAMES[id]){ $('save').value = `${SAVE_NAMES[id]}-run${$('run').value}`; saved = false; }
   const r = await fetch(`/api/fault?id=${id}&run=${$('run').value}`, {method: 'POST'});
   $('log').textContent = `${new Date().toLocaleTimeString()} ${await r.json()}\n` + $('log').textContent;
+}
+async function saveRun(){
+  const r = await fetch(`/api/save?name=${encodeURIComponent($('save').value)}`, {method: 'POST'});
+  const msg = await r.json();
+  if (msg.startsWith('saved')) saved = true;
+  $('log').textContent = `${new Date().toLocaleTimeString()} ${msg}\n` + $('log').textContent;
 }
 
 async function init(){

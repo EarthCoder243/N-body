@@ -74,6 +74,15 @@ def status():
     st["time"] = (start + time.time()) / 2
     return st
 
+def runlog():
+    #Supervisor events, supervisor log and node list, for saving a fault run (supervisor's node only)
+    sup = supervisor()
+    return {
+        "events": run(f"docker exec {sup} cat {EVENTS}", 30) if sup else "",
+        "log": run("docker service logs nbody_supervisor 2>&1", 60),
+        "nodes": run("docker node ls", 10),
+    }
+
 def events(since):
     #New supervisor events, only on the node running the supervisor
     sup = supervisor()
@@ -214,6 +223,8 @@ class Handler(BaseHTTPRequestHandler):
             self.reply(particles())
         elif url.path == "/preflight":
             self.reply(preflight())
+        elif url.path == "/runlog":
+            self.reply(runlog())
         else:
             self.send_error(404)
 

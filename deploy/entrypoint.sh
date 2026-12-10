@@ -17,6 +17,7 @@ install -o mpi -g mpi -m 0600 /run/secrets/mpi_ssh_key /home/mpi/.ssh/id_ed25519
 install -o mpi -g mpi -m 0600 /run/secrets/mpi_ssh_pub /home/mpi/.ssh/authorized_keys
 cat > /home/mpi/.ssh/config << 'EOF'
 Host *
+    Port 2222
     IdentityFile ~/.ssh/id_ed25519
     IdentitiesOnly yes
     StrictHostKeyChecking no

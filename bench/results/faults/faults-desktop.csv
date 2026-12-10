@@ -1,0 +1,9 @@
+1795861615.256451409,F1,1,docker kill 8a345fd8929e
+1796371843.659,F1,1,docker kill 94087b45c529
+1796372140.276,F1,2,docker kill f597849e4b7c
+1796372395.586,F1,3,docker kill 6568177ed42c
+1796372977.879,F4,1,burner start 24 threads
+1796373240.791,F4,2,burner start 24 threads
+1796373503.731,F4,3,burner start 24 threads
+1796375122.631,F6,1,stopping docker on leader DESKTOP-5H0S4S4
+1796375491.893,F6,2,stopping docker on leader DESKTOP-5H0S4S4

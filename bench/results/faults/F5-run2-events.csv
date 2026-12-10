@@ -1,0 +1,38 @@
+1796374479.082,supervisor_start,DESKTOP-5H0S4S4
+1796374479.237,worker_seen,192.168.73.10 DESKTOP-5H0S4S4 omp
+1796374479.515,worker_seen,192.168.73.12 TheLaptop cuda
+1796374484.584,launch,2 workers DESKTOP-5H0S4S4/omp TheLaptop/cuda
+1796374486.820,resume,Resumed at step 1400 from rank 1's checkpoint
+1796374487.855,progress,progress step=1410
+1796374488.650,rebalance,rebalance step=1420 imbalance=1.155 rank0_count=17420
+1796374488.650,progress,progress step=1420
+1796374489.347,progress,progress step=1430
+1796374490.028,progress,progress step=1440
+1796374490.723,progress,progress step=1450
+1796374491.387,progress,progress step=1460
+1796374492.109,progress,progress step=1470
+1796374492.780,progress,progress step=1480
+1796374493.459,progress,progress step=1490
+1796374494.165,progress,progress step=1500
+1796374494.889,progress,progress step=1510
+1796374495.545,progress,progress step=1520
+1796374496.234,progress,progress step=1530
+1796374496.924,progress,progress step=1540
+1796374497.633,progress,progress step=1550
+1796374498.294,progress,progress step=1560
+1796374498.983,progress,progress step=1570
+1796374499.691,rebalance,rebalance step=1580 imbalance=1.054 rank0_count=15932
+1796374499.691,progress,progress step=1580
+1796374500.363,progress,progress step=1590
+1796374501.018,progress,progress step=1600
+1796374501.686,progress,progress step=1610
+1796374502.355,progress,progress step=1620
+1796374502.983,progress,progress step=1630
+1796374503.739,rebalance,rebalance step=1640 imbalance=1.052 rank0_count=14576
+1796374503.740,progress,progress step=1640
+1796374504.379,progress,progress step=1650
+1796374504.988,progress,progress step=1660
+1796374505.593,progress,progress step=1670
+1796374506.273,rebalance,rebalance step=1680 imbalance=1.095 rank0_count=17118
+1796374506.274,progress,progress step=1680
+1796374507.023,progress,progress step=1690

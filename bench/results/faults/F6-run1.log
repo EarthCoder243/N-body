@@ -1,0 +1,898 @@
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375058.524,supervisor_start,laptop
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375058.862,worker_seen,192.168.73.11 laptop cuda
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375058.882,worker_seen,192.168.73.10 DESKTOP-5H0S4S4 omp
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375061.162,worker_seen,192.168.73.12 TheLaptop cuda
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375066.530,launch,3 workers DESKTOP-5H0S4S4/omp TheLaptop/cuda laptop/cuda
+nbody_supervisor.1.ripijzyp51m4@laptop    | CUDA device: NVIDIA GeForce RTX 3050 Ti Laptop GPU, block size 256
+nbody_supervisor.1.ripijzyp51m4@laptop    | CUDA device: NVIDIA GeForce RTX 5060 Laptop GPU, block size 256
+nbody_supervisor.1.ripijzyp51m4@laptop    | No checkpoints on any rank, starting new
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375067.972,resume,No checkpoints on any rank, starting new
+nbody_supervisor.1.ripijzyp51m4@laptop    | [rank 0] host=DESKTOP-5H0S4S4,backend=omp,threads=24,throughput=3.359e+10,begin=0,count=9429
+nbody_supervisor.1.ripijzyp51m4@laptop    | [rank 1] host=TheLaptop,backend=cuda,threads=20,throughput=1.272e+11,begin=9429,count=35711
+nbody_supervisor.1.ripijzyp51m4@laptop    | [rank 2] host=laptop,backend=cuda,threads=16,throughput=1.955e+11,begin=45140,count=54860
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=10
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375068.722,progress,progress step=10
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=20,imbalance=1.318,rank0_count=6219
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375069.231,rebalance,rebalance step=20 imbalance=1.318 rank0_count=6219
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=20
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375069.231,progress,progress step=20
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=30
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375069.607,progress,progress step=30
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=40,imbalance=1.091,rank0_count=5387
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375070.060,rebalance,rebalance step=40 imbalance=1.091 rank0_count=5387
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=40
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375070.061,progress,progress step=40
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=50
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375070.443,progress,progress step=50
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=60,imbalance=1.089,rank0_count=4807
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375070.852,rebalance,rebalance step=60 imbalance=1.089 rank0_count=4807
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=60
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375070.852,progress,progress step=60
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=70
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375071.247,progress,progress step=70
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=80
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375071.624,progress,progress step=80
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=90
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375072.005,progress,progress step=90
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=100,imbalance=1.076,rank0_count=5526
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375072.450,rebalance,rebalance step=100 imbalance=1.076 rank0_count=5526
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=100
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375072.450,progress,progress step=100
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=110
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375072.873,progress,progress step=110
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=120,imbalance=1.096,rank0_count=4775
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375073.305,rebalance,rebalance step=120 imbalance=1.096 rank0_count=4775
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=120
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375073.306,progress,progress step=120
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=130
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375073.716,progress,progress step=130
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=140,imbalance=1.157,rank0_count=5421
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375074.128,rebalance,rebalance step=140 imbalance=1.157 rank0_count=5421
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=140
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375074.129,progress,progress step=140
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=150
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375074.519,progress,progress step=150
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=160
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375074.915,progress,progress step=160
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=170
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375075.283,progress,progress step=170
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=180,imbalance=1.100,rank0_count=5379
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375075.703,rebalance,rebalance step=180 imbalance=1.100 rank0_count=5379
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=180
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375075.704,progress,progress step=180
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=190
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375076.111,progress,progress step=190
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=200
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375076.478,progress,progress step=200
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=210
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375076.883,progress,progress step=210
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=220
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375077.273,progress,progress step=220
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=230
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375077.652,progress,progress step=230
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=240,imbalance=1.070,rank0_count=6165
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375078.060,rebalance,rebalance step=240 imbalance=1.070 rank0_count=6165
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=240
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375078.060,progress,progress step=240
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=250
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375078.472,progress,progress step=250
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=260,imbalance=1.074,rank0_count=6251
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375078.900,rebalance,rebalance step=260 imbalance=1.074 rank0_count=6251
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=260
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375078.900,progress,progress step=260
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=270
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375079.299,progress,progress step=270
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=280,imbalance=1.135,rank0_count=6890
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375079.749,rebalance,rebalance step=280 imbalance=1.135 rank0_count=6890
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=280
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375079.749,progress,progress step=280
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=290
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375080.156,progress,progress step=290
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=300,imbalance=1.093,rank0_count=5958
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375080.603,rebalance,rebalance step=300 imbalance=1.093 rank0_count=5958
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=300
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375080.603,progress,progress step=300
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=310
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375081.009,progress,progress step=310
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=320
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375081.395,progress,progress step=320
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=330
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375081.805,progress,progress step=330
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=340,imbalance=1.070,rank0_count=6252
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375082.219,rebalance,rebalance step=340 imbalance=1.070 rank0_count=6252
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=340
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375082.219,progress,progress step=340
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=350
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375082.628,progress,progress step=350
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=360
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375083.030,progress,progress step=360
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=370
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375083.426,progress,progress step=370
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=380,imbalance=1.071,rank0_count=6999
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375083.885,rebalance,rebalance step=380 imbalance=1.071 rank0_count=6999
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=380
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375083.885,progress,progress step=380
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=390
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375084.284,progress,progress step=390
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=400
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375084.689,progress,progress step=400
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=410
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375085.132,progress,progress step=410
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=420
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375085.557,progress,progress step=420
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=430
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375085.949,progress,progress step=430
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=440
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375086.402,progress,progress step=440
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=450
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375086.820,progress,progress step=450
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=460,imbalance=1.149,rank0_count=5656
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375087.271,rebalance,rebalance step=460 imbalance=1.149 rank0_count=5656
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=460
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375087.272,progress,progress step=460
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=470
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375087.672,progress,progress step=470
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=480
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375088.081,progress,progress step=480
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=490
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375088.450,progress,progress step=490
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=500
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375088.833,progress,progress step=500
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=510
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375089.253,progress,progress step=510
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=520
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375089.642,progress,progress step=520
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=530
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375090.016,progress,progress step=530
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=540,imbalance=1.054,rank0_count=6181
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375090.423,rebalance,rebalance step=540 imbalance=1.054 rank0_count=6181
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=540
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375090.423,progress,progress step=540
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=550
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375090.828,progress,progress step=550
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=560
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375091.219,progress,progress step=560
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=570
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375091.608,progress,progress step=570
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=580,imbalance=1.050,rank0_count=6235
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375092.060,rebalance,rebalance step=580 imbalance=1.050 rank0_count=6235
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=580
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375092.060,progress,progress step=580
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=590
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375092.448,progress,progress step=590
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=600,imbalance=1.071,rank0_count=6866
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375092.870,rebalance,rebalance step=600 imbalance=1.071 rank0_count=6866
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=600
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375092.870,progress,progress step=600
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=610
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375093.331,progress,progress step=610
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=620,imbalance=1.065,rank0_count=6311
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375093.783,rebalance,rebalance step=620 imbalance=1.065 rank0_count=6311
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=620
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375093.784,progress,progress step=620
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=630
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375094.200,progress,progress step=630
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=640
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375094.613,progress,progress step=640
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=650
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375095.004,progress,progress step=650
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=660,imbalance=1.052,rank0_count=7037
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375095.493,rebalance,rebalance step=660 imbalance=1.052 rank0_count=7037
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=660
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375095.493,progress,progress step=660
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=670
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375095.903,progress,progress step=670
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=680,imbalance=1.076,rank0_count=6267
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375096.352,rebalance,rebalance step=680 imbalance=1.076 rank0_count=6267
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=680
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375096.352,progress,progress step=680
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=690
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375096.767,progress,progress step=690
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=700
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375097.148,progress,progress step=700
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=710
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375097.597,progress,progress step=710
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=720
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375098.003,progress,progress step=720
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=730
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375098.391,progress,progress step=730
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=740
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375098.795,progress,progress step=740
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=750
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375099.184,progress,progress step=750
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=760,imbalance=1.058,rank0_count=6440
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375099.616,rebalance,rebalance step=760 imbalance=1.058 rank0_count=6440
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=760
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375099.617,progress,progress step=760
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=770
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375100.032,progress,progress step=770
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=780
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375100.435,progress,progress step=780
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=790
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375100.821,progress,progress step=790
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=800,imbalance=1.057,rank0_count=6862
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375101.271,rebalance,rebalance step=800 imbalance=1.057 rank0_count=6862
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=800
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375101.271,progress,progress step=800
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=810
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375101.700,progress,progress step=810
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=820,imbalance=1.054,rank0_count=6355
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375102.115,rebalance,rebalance step=820 imbalance=1.054 rank0_count=6355
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=820
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375102.115,progress,progress step=820
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=830
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375102.528,progress,progress step=830
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=840
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375102.926,progress,progress step=840
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=850
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375103.309,progress,progress step=850
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=860,imbalance=1.124,rank0_count=6862
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375103.771,rebalance,rebalance step=860 imbalance=1.124 rank0_count=6862
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=860
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375103.772,progress,progress step=860
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=870
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375104.188,progress,progress step=870
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=880,imbalance=1.078,rank0_count=6290
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375104.619,rebalance,rebalance step=880 imbalance=1.078 rank0_count=6290
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=880
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375104.619,progress,progress step=880
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=890
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375105.012,progress,progress step=890
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=900
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375105.396,progress,progress step=900
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=910
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375105.832,progress,progress step=910
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=920
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375106.231,progress,progress step=920
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=930
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375106.613,progress,progress step=930
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=940,imbalance=1.064,rank0_count=5733
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375107.044,rebalance,rebalance step=940 imbalance=1.064 rank0_count=5733
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=940
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375107.044,progress,progress step=940
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=950
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375107.437,progress,progress step=950
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=960,imbalance=1.057,rank0_count=5944
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375107.842,rebalance,rebalance step=960 imbalance=1.057 rank0_count=5944
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=960
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375107.842,progress,progress step=960
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=970
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375108.238,progress,progress step=970
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=980
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375108.620,progress,progress step=980
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=990
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375108.993,progress,progress step=990
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1000,imbalance=1.100,rank0_count=6795
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375109.434,rebalance,rebalance step=1000 imbalance=1.100 rank0_count=6795
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1000
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375109.434,progress,progress step=1000
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1010
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375109.872,progress,progress step=1010
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1020
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375110.259,progress,progress step=1020
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1030
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375110.668,progress,progress step=1030
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1040,imbalance=1.065,rank0_count=6247
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375111.098,rebalance,rebalance step=1040 imbalance=1.065 rank0_count=6247
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1040
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375111.098,progress,progress step=1040
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1050
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375111.487,progress,progress step=1050
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1060,imbalance=1.068,rank0_count=7196
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375111.946,rebalance,rebalance step=1060 imbalance=1.068 rank0_count=7196
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1060
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375111.946,progress,progress step=1060
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1070
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375112.372,progress,progress step=1070
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1080,imbalance=1.055,rank0_count=6660
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375112.815,rebalance,rebalance step=1080 imbalance=1.055 rank0_count=6660
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1080
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375112.815,progress,progress step=1080
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1090
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375113.220,progress,progress step=1090
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1100
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375113.633,progress,progress step=1100
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1110
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375114.078,progress,progress step=1110
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1120,imbalance=1.059,rank0_count=6066
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375114.520,rebalance,rebalance step=1120 imbalance=1.059 rank0_count=6066
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1120
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375114.520,progress,progress step=1120
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1130
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375114.901,progress,progress step=1130
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1140,imbalance=1.051,rank0_count=5575
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375115.328,rebalance,rebalance step=1140 imbalance=1.051 rank0_count=5575
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1140
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375115.329,progress,progress step=1140
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1150
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375115.719,progress,progress step=1150
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1160
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375116.095,progress,progress step=1160
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1170
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375116.504,progress,progress step=1170
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1180,imbalance=1.080,rank0_count=6027
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375116.917,rebalance,rebalance step=1180 imbalance=1.080 rank0_count=6027
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1180
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375116.917,progress,progress step=1180
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1190
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375117.312,progress,progress step=1190
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1200,imbalance=1.088,rank0_count=6503
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375117.750,rebalance,rebalance step=1200 imbalance=1.088 rank0_count=6503
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1200
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375117.750,progress,progress step=1200
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1210
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375118.181,progress,progress step=1210
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1220
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375118.574,progress,progress step=1220
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1230
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375118.982,progress,progress step=1230
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1240
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375119.383,progress,progress step=1240
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1250
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375119.770,progress,progress step=1250
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1260
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375120.164,progress,progress step=1260
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1270
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375120.554,progress,progress step=1270
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1280
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375120.976,progress,progress step=1280
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1290
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375121.368,progress,progress step=1290
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1300,imbalance=1.082,rank0_count=5729
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375121.791,rebalance,rebalance step=1300 imbalance=1.082 rank0_count=5729
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1300
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375121.792,progress,progress step=1300
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1310
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375122.216,progress,progress step=1310
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1320
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375122.606,progress,progress step=1320
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1330
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375122.980,progress,progress step=1330
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1340
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375123.387,progress,progress step=1340
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1350
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375123.765,progress,progress step=1350
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1360
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375124.161,progress,progress step=1360
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1370
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375124.563,progress,progress step=1370
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1380,imbalance=1.075,rank0_count=5939
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375124.998,rebalance,rebalance step=1380 imbalance=1.075 rank0_count=5939
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1380
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375124.998,progress,progress step=1380
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1390
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375125.395,progress,progress step=1390
+nbody_supervisor.1.ripijzyp51m4@laptop    | --------------------------------------------------------------------------
+nbody_supervisor.1.ripijzyp51m4@laptop    | ORTE has lost communication with a remote daemon.
+nbody_supervisor.1.ripijzyp51m4@laptop    | 
+nbody_supervisor.1.ripijzyp51m4@laptop    |   HNP daemon   : [[9153,0],0] on node laptop
+nbody_supervisor.1.ripijzyp51m4@laptop    |   Remote daemon: [[9153,0],1] on node 192.168.73.10
+nbody_supervisor.1.ripijzyp51m4@laptop    | 
+nbody_supervisor.1.ripijzyp51m4@laptop    | This is usually due to either a failure of the TCP network
+nbody_supervisor.1.ripijzyp51m4@laptop    | connection to the node, or possibly an internal failure of
+nbody_supervisor.1.ripijzyp51m4@laptop    | the daemon itself. We cannot recover from this failure, and
+nbody_supervisor.1.ripijzyp51m4@laptop    | therefore will terminate the job.
+nbody_supervisor.1.ripijzyp51m4@laptop    | --------------------------------------------------------------------------
+nbody_supervisor.1.ripijzyp51m4@laptop    | --------------------------------------------------------------------------
+nbody_supervisor.1.ripijzyp51m4@laptop    | An MPI communication peer process has unexpectedly disconnected.  This
+nbody_supervisor.1.ripijzyp51m4@laptop    | usually indicates a failure in the peer process (e.g., a crash or
+nbody_supervisor.1.ripijzyp51m4@laptop    | otherwise exiting without calling MPI_FINALIZE first).
+nbody_supervisor.1.ripijzyp51m4@laptop    | 
+nbody_supervisor.1.ripijzyp51m4@laptop    | Although this local MPI process will likely now behave unpredictably
+nbody_supervisor.1.ripijzyp51m4@laptop    | (it may even hang or crash), the root cause of this problem is the
+nbody_supervisor.1.ripijzyp51m4@laptop    | failure of the peer -- that is what you need to investigate.  For
+nbody_supervisor.1.ripijzyp51m4@laptop    | example, there may be a core file that you can examine.  More
+nbody_supervisor.1.ripijzyp51m4@laptop    | generally: such peer hangups are frequently caused by application bugs
+nbody_supervisor.1.ripijzyp51m4@laptop    | or other external events.
+nbody_supervisor.1.ripijzyp51m4@laptop    | 
+nbody_supervisor.1.ripijzyp51m4@laptop    |   Local host: TheLaptop
+nbody_supervisor.1.ripijzyp51m4@laptop    |   Local PID:  46
+nbody_supervisor.1.ripijzyp51m4@laptop    |   Peer host:  (null)
+nbody_supervisor.1.ripijzyp51m4@laptop    | --------------------------------------------------------------------------
+nbody_supervisor.1.ripijzyp51m4@laptop    | [laptop][[9153,1],2][../../../../../../opal/mca/btl/tcp/btl_tcp_frag.c:135:mca_btl_tcp_frag_send] mca_btl_tcp_frag_send: writev failed: Connection reset by peer (104)
+nbody_supervisor.1.ripijzyp51m4@laptop    | [laptop][[9153,1],2][../../../../../../opal/mca/btl/tcp/btl_tcp_endpoint.c:1065:mca_btl_tcp_endpoint_send_handler] invalid connection state (2)
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375127.579,exit,205
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375130.081,worker_lost,192.168.73.10 DESKTOP-5H0S4S4
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375135.084,launch,2 workers TheLaptop/cuda laptop/cuda
+nbody_supervisor.1.ripijzyp51m4@laptop    | CUDA device: NVIDIA GeForce RTX 3050 Ti Laptop GPU, block size 256
+nbody_supervisor.1.ripijzyp51m4@laptop    | CUDA device: NVIDIA GeForce RTX 5060 Laptop GPU, block size 256
+nbody_supervisor.1.ripijzyp51m4@laptop    | Resumed at step 1300 from rank 0's checkpoint
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375137.838,resume,Resumed at step 1300 from rank 0's checkpoint
+nbody_supervisor.1.ripijzyp51m4@laptop    | [rank 1] host=laptop,backend=cuda,threads=16,throughput=2.051e+11,begin=37926,count=62074
+nbody_supervisor.1.ripijzyp51m4@laptop    | [rank 0] host=TheLaptop,backend=cuda,threads=20,throughput=1.253e+11,begin=0,count=37926
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1310
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375138.380,progress,progress step=1310
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1320
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375138.696,progress,progress step=1320
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1330
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375138.998,progress,progress step=1330
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1340
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375139.302,progress,progress step=1340
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1350
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375139.631,progress,progress step=1350
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1360
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375139.950,progress,progress step=1360
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1370
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375140.269,progress,progress step=1370
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1380
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375140.577,progress,progress step=1380
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1390
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375140.927,progress,progress step=1390
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1400
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375141.238,progress,progress step=1400
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1410
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375141.581,progress,progress step=1410
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1420
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375141.905,progress,progress step=1420
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1430
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375142.213,progress,progress step=1430
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1440
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375142.520,progress,progress step=1440
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1450
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375142.834,progress,progress step=1450
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1460
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375143.179,progress,progress step=1460
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1470
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375143.498,progress,progress step=1470
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1480
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375143.819,progress,progress step=1480
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1490
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375144.130,progress,progress step=1490
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1500
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375144.459,progress,progress step=1500
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1510
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375144.782,progress,progress step=1510
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1520
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375145.088,progress,progress step=1520
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1530
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375145.441,progress,progress step=1530
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1540
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375145.753,progress,progress step=1540
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1550
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375146.063,progress,progress step=1550
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1560
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375146.383,progress,progress step=1560
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1570
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375146.718,progress,progress step=1570
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1580,imbalance=1.061,rank0_count=40847
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375147.042,rebalance,rebalance step=1580 imbalance=1.061 rank0_count=40847
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1580
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375147.042,progress,progress step=1580
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1590
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375147.353,progress,progress step=1590
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1600
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375147.661,progress,progress step=1600
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1610
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375148.003,progress,progress step=1610
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1620
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375148.314,progress,progress step=1620
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1630
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375148.620,progress,progress step=1630
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1640
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375148.952,progress,progress step=1640
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1650
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375149.264,progress,progress step=1650
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1660
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375149.577,progress,progress step=1660
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1670
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375149.910,progress,progress step=1670
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1680,imbalance=1.055,rank0_count=43518
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375150.270,rebalance,rebalance step=1680 imbalance=1.055 rank0_count=43518
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1680
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375150.270,progress,progress step=1680
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1690
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375150.614,progress,progress step=1690
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1700,imbalance=1.053,rank0_count=40948
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375150.966,rebalance,rebalance step=1700 imbalance=1.053 rank0_count=40948
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1700
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375150.966,progress,progress step=1700
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1710
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375151.338,progress,progress step=1710
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1720,imbalance=1.052,rank0_count=43486
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375151.684,rebalance,rebalance step=1720 imbalance=1.052 rank0_count=43486
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1720
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375151.684,progress,progress step=1720
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1730
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375152.025,progress,progress step=1730
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1740
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375152.374,progress,progress step=1740
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1750
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375152.706,progress,progress step=1750
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1760
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375153.039,progress,progress step=1760
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1770
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375153.367,progress,progress step=1770
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1780
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375153.710,progress,progress step=1780
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1790
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375154.044,progress,progress step=1790
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1800,imbalance=1.070,rank0_count=40074
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375154.397,rebalance,rebalance step=1800 imbalance=1.070 rank0_count=40074
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1800
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375154.397,progress,progress step=1800
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1810
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375154.751,progress,progress step=1810
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1820
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375155.068,progress,progress step=1820
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1830
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375155.377,progress,progress step=1830
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1840,imbalance=1.074,rank0_count=43686
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375155.746,rebalance,rebalance step=1840 imbalance=1.074 rank0_count=43686
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1840
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375155.747,progress,progress step=1840
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1850
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375156.073,progress,progress step=1850
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1860,imbalance=1.056,rank0_count=40928
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375156.445,rebalance,rebalance step=1860 imbalance=1.056 rank0_count=40928
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1860
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375156.445,progress,progress step=1860
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1870
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375156.761,progress,progress step=1870
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1880
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375157.089,progress,progress step=1880
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1890
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375157.394,progress,progress step=1890
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1900
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375157.704,progress,progress step=1900
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1910
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375158.051,progress,progress step=1910
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=1920,imbalance=1.063,rank0_count=43987
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375158.411,rebalance,rebalance step=1920 imbalance=1.063 rank0_count=43987
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1920
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375158.411,progress,progress step=1920
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1930
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375158.744,progress,progress step=1930
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1940
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375159.079,progress,progress step=1940
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1950
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375159.431,progress,progress step=1950
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1960
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375159.764,progress,progress step=1960
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1970
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375160.103,progress,progress step=1970
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1980
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375160.481,progress,progress step=1980
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=1990
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375160.821,progress,progress step=1990
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2000,imbalance=1.062,rank0_count=40941
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375161.179,rebalance,rebalance step=2000 imbalance=1.062 rank0_count=40941
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2000
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375161.179,progress,progress step=2000
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2010
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375161.565,progress,progress step=2010
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2020
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375161.878,progress,progress step=2020
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2030
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375162.194,progress,progress step=2030
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2040
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375162.498,progress,progress step=2040
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2050
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375162.849,progress,progress step=2050
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2060
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375163.156,progress,progress step=2060
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2070
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375163.485,progress,progress step=2070
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2080,imbalance=1.055,rank0_count=43613
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375163.850,rebalance,rebalance step=2080 imbalance=1.055 rank0_count=43613
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2080
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375163.850,progress,progress step=2080
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2090
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375164.188,progress,progress step=2090
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2100,imbalance=1.055,rank0_count=40925
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375164.545,rebalance,rebalance step=2100 imbalance=1.055 rank0_count=40925
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2100
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375164.545,progress,progress step=2100
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2110
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375164.898,progress,progress step=2110
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2120
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375165.238,progress,progress step=2120
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2130
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375165.545,progress,progress step=2130
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2140
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375165.869,progress,progress step=2140
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2150
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375166.189,progress,progress step=2150
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2160
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375166.522,progress,progress step=2160
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2170
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375166.841,progress,progress step=2170
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2180
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375167.176,progress,progress step=2180
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2190
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375167.517,progress,progress step=2190
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2200
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375167.821,progress,progress step=2200
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2210
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375168.165,progress,progress step=2210
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2220,imbalance=1.068,rank0_count=44240
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375168.555,rebalance,rebalance step=2220 imbalance=1.068 rank0_count=44240
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2220
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375168.555,progress,progress step=2220
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2230
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375168.899,progress,progress step=2230
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2240
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375169.231,progress,progress step=2240
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2250
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375169.602,progress,progress step=2250
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2260
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375169.933,progress,progress step=2260
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2270
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375170.266,progress,progress step=2270
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2280
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375170.603,progress,progress step=2280
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2290
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375170.949,progress,progress step=2290
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2300
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375171.298,progress,progress step=2300
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2310
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375171.658,progress,progress step=2310
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2320
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375172.035,progress,progress step=2320
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2330
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375172.378,progress,progress step=2330
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2340,imbalance=1.071,rank0_count=40752
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375172.735,rebalance,rebalance step=2340 imbalance=1.071 rank0_count=40752
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2340
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375172.735,progress,progress step=2340
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2350
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375173.110,progress,progress step=2350
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2360,imbalance=1.078,rank0_count=44590
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375173.456,rebalance,rebalance step=2360 imbalance=1.078 rank0_count=44590
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2360
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375173.457,progress,progress step=2360
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2370
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375173.788,progress,progress step=2370
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2380
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375174.148,progress,progress step=2380
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2390
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375174.497,progress,progress step=2390
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2400
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375174.822,progress,progress step=2400
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2410
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375175.189,progress,progress step=2410
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2420
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375175.535,progress,progress step=2420
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2430
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375175.863,progress,progress step=2430
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2440,imbalance=1.083,rank0_count=40535
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375176.223,rebalance,rebalance step=2440 imbalance=1.083 rank0_count=40535
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2440
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375176.223,progress,progress step=2440
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2450
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375176.572,progress,progress step=2450
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2460
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375176.877,progress,progress step=2460
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2470
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375177.192,progress,progress step=2470
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2480
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375177.511,progress,progress step=2480
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2490
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375177.840,progress,progress step=2490
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2500
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375178.144,progress,progress step=2500
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2510
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375178.472,progress,progress step=2510
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2520
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375178.801,progress,progress step=2520
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2530
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375179.115,progress,progress step=2530
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2540
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375179.429,progress,progress step=2540
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2550
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375179.745,progress,progress step=2550
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2560
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375180.079,progress,progress step=2560
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2570
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375180.406,progress,progress step=2570
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2580
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375180.717,progress,progress step=2580
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2590
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375181.032,progress,progress step=2590
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2600
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375181.349,progress,progress step=2600
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2610
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375181.702,progress,progress step=2610
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2620
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375182.015,progress,progress step=2620
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2630
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375182.354,progress,progress step=2630
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2640
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375182.665,progress,progress step=2640
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2650
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375182.987,progress,progress step=2650
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2660
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375183.312,progress,progress step=2660
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2670
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375183.657,progress,progress step=2670
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2680
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375183.963,progress,progress step=2680
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2690
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375184.270,progress,progress step=2690
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2700,imbalance=1.063,rank0_count=43592
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375184.666,rebalance,rebalance step=2700 imbalance=1.063 rank0_count=43592
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2700
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375184.666,progress,progress step=2700
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2710
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375185.060,progress,progress step=2710
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2720
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375185.397,progress,progress step=2720
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2730
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375185.726,progress,progress step=2730
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2740,imbalance=1.062,rank0_count=40550
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375186.097,rebalance,rebalance step=2740 imbalance=1.062 rank0_count=40550
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2740
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375186.097,progress,progress step=2740
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2750
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375186.419,progress,progress step=2750
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2760
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375186.737,progress,progress step=2760
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2770
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375187.074,progress,progress step=2770
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2780
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375187.384,progress,progress step=2780
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2790
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375187.710,progress,progress step=2790
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2800,imbalance=1.060,rank0_count=43472
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375188.095,rebalance,rebalance step=2800 imbalance=1.060 rank0_count=43472
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2800
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375188.095,progress,progress step=2800
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2810
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375188.458,progress,progress step=2810
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2820,imbalance=1.064,rank0_count=40334
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375188.813,rebalance,rebalance step=2820 imbalance=1.064 rank0_count=40334
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2820
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375188.813,progress,progress step=2820
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2830
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375189.168,progress,progress step=2830
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2840
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375189.481,progress,progress step=2840
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2850
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375189.811,progress,progress step=2850
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2860
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375190.140,progress,progress step=2860
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2870
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375190.503,progress,progress step=2870
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2880
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375190.808,progress,progress step=2880
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2890
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375191.135,progress,progress step=2890
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2900,imbalance=1.052,rank0_count=42856
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375191.494,rebalance,rebalance step=2900 imbalance=1.052 rank0_count=42856
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2900
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375191.495,progress,progress step=2900
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2910
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375191.865,progress,progress step=2910
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2920,imbalance=1.076,rank0_count=39194
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375192.219,rebalance,rebalance step=2920 imbalance=1.076 rank0_count=39194
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2920
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375192.219,progress,progress step=2920
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2930
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375192.570,progress,progress step=2930
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=2940,imbalance=1.068,rank0_count=42463
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375192.925,rebalance,rebalance step=2940 imbalance=1.068 rank0_count=42463
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2940
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375192.926,progress,progress step=2940
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2950
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375193.279,progress,progress step=2950
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2960
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375193.618,progress,progress step=2960
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2970
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375194.006,progress,progress step=2970
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2980
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375194.344,progress,progress step=2980
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=2990
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375194.719,progress,progress step=2990
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3000
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375195.073,progress,progress step=3000
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3010
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375195.432,progress,progress step=3010
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=3020,imbalance=1.053,rank0_count=39893
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375195.784,rebalance,rebalance step=3020 imbalance=1.053 rank0_count=39893
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3020
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375195.784,progress,progress step=3020
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3030
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375196.155,progress,progress step=3030
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=3040,imbalance=1.068,rank0_count=43201
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375196.488,rebalance,rebalance step=3040 imbalance=1.068 rank0_count=43201
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3040
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375196.489,progress,progress step=3040
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3050
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375196.830,progress,progress step=3050
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3060
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375197.204,progress,progress step=3060
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3070
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375197.535,progress,progress step=3070
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=3080,imbalance=1.080,rank0_count=39323
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375197.888,rebalance,rebalance step=3080 imbalance=1.080 rank0_count=39323
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3080
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375197.888,progress,progress step=3080
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3090
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375198.218,progress,progress step=3090
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=3100,imbalance=1.060,rank0_count=42209
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375198.579,rebalance,rebalance step=3100 imbalance=1.060 rank0_count=42209
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3100
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375198.579,progress,progress step=3100
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3110
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375198.949,progress,progress step=3110
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3120
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375199.346,progress,progress step=3120
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3130
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375199.795,progress,progress step=3130
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=3140,imbalance=1.141,rank0_count=49233
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375200.167,rebalance,rebalance step=3140 imbalance=1.141 rank0_count=49233
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3140
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375200.168,progress,progress step=3140
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3150
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375200.530,progress,progress step=3150
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=3160,imbalance=1.168,rank0_count=40834
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375200.917,rebalance,rebalance step=3160 imbalance=1.168 rank0_count=40834
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3160
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375200.917,progress,progress step=3160
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3170
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375201.246,progress,progress step=3170
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3180
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375201.560,progress,progress step=3180
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3190
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375201.910,progress,progress step=3190
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3200
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375202.217,progress,progress step=3200
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3210
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375202.554,progress,progress step=3210
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3220
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375202.866,progress,progress step=3220
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3230
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375203.187,progress,progress step=3230
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3240
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375203.514,progress,progress step=3240
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3250
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375203.826,progress,progress step=3250
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3260
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375204.138,progress,progress step=3260
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3270
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375204.457,progress,progress step=3270
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3280
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375204.770,progress,progress step=3280
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3290
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375205.086,progress,progress step=3290
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=3300,imbalance=1.075,rank0_count=44501
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375205.482,rebalance,rebalance step=3300 imbalance=1.075 rank0_count=44501
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3300
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375205.482,progress,progress step=3300
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3310
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375205.837,progress,progress step=3310
+nbody_supervisor.1.ripijzyp51m4@laptop    | rebalance step=3320,imbalance=1.072,rank0_count=40960
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375206.196,rebalance,rebalance step=3320 imbalance=1.072 rank0_count=40960
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3320
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375206.197,progress,progress step=3320
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3330
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375206.543,progress,progress step=3330
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3340
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375206.855,progress,progress step=3340
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3350
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375207.187,progress,progress step=3350
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3360
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375207.498,progress,progress step=3360
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3370
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375207.830,progress,progress step=3370
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3380
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375208.142,progress,progress step=3380
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3390
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375208.460,progress,progress step=3390
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3400
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375208.775,progress,progress step=3400
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3410
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375209.122,progress,progress step=3410
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3420
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375209.435,progress,progress step=3420
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3430
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375209.758,progress,progress step=3430
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3440
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375210.074,progress,progress step=3440
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3450
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375210.392,progress,progress step=3450
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3460
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375210.708,progress,progress step=3460
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3470
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375211.024,progress,progress step=3470
+nbody_supervisor.1.ripijzyp51m4@laptop    | progress step=3480
+nbody_supervisor.1.ripijzyp51m4@laptop    | 1796375211.369,progress,progress step=3480

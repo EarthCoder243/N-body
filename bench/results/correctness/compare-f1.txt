@@ -1,0 +1,1 @@
+n=20000,max_pos_err=1.633e-05,rms_pos_err=2.187e-06,rel_max_pos_err=6.058e-07,max_vel_err=2.593e-06,tol=1.0e-04->MATCH

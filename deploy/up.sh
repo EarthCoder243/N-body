@@ -12,7 +12,11 @@ else
     GPU_IMAGE="nbody-gpu:$TAG"
 fi
 export IMAGE GPU_IMAGE
-if [ "${LOCAL:-0}" = "1" ]; then
+if [ "${HOSTNET:-0}" = "1" ]; then
+    : "${MANAGER_IPS:?set MANAGER_IPS=<ip1>,<ip2>,<ip3>}"
+    export MANAGER_IPS
+    docker stack deploy -c stack-hostnet.yml nbody
+elif [ "${LOCAL:-0}" = "1" ]; then
     docker stack deploy -c stack.yml -c stack.local.yml nbody
 else
     docker stack deploy -c stack.yml nbody

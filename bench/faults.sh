@@ -15,7 +15,7 @@ record ()
 
 case "$FAULT" in
     F1) #Worker container crash, run on the node with target worker
-        CONTAINER="$(docker ps -q -f name=nbody_worker-cpu | head -n 1)"
+        CONTAINER="$(docker ps -q -f name=nbody_worker | head -n 1)"
         [ -n "$CONTAINER" ] || { echo "No worker container on this node" >&2; exit 1; }
         record "docker kill $CONTAINER"
         docker kill "$CONTAINER" > /dev/null

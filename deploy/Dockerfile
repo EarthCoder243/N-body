@@ -27,7 +27,7 @@ RUN userdel -r ubuntu \
     && rm -f /etc/ssh/ssh_host_*
 
 RUN printf '%s\n' \
-    'Port 22' \
+    'Port 2222' \
     'PermitRootLogin no' \
     'PasswordAuthentication no' \
     'PubkeyAuthentication yes' \
@@ -39,6 +39,7 @@ COPY deploy/entrypoint.sh /usr/local/sbin/entrypoint
 COPY deploy/heartbeat.py deploy/supervisor.py /opt/nbody/
 
 RUN sed -i 's/\r$//' /usr/local/sbin/entrypoint /opt/nbody/*.py \
-    && chmod 0755 /usr/local/sbin/entrypoint
+    && chmod 0755 /usr/local/sbin/entrypoint \
+    && rm -f /usr/lib/*/hwloc/hwloc_gl.so
 
 ENTRYPOINT ["/usr/local/sbin/entrypoint"]
